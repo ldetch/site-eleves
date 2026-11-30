@@ -1,0 +1,39 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ressources de cours</title><style>:root { --accent: #185a77; --ink: #20303b; }
+body { color: var(--ink); line-height: 1.65; }
+main { max-width: 850px; }
+h1, h2, h3 { color: var(--accent); }
+.pp-definition, .pp-exemple, .pp-solution { border-left: 4px solid var(--accent); padding: .8rem 1rem; margin: 1.2rem 0; background: #f2f7fa; }
+.pp-solution { border-color: #a62f35; background: #fff5f5; }
+img, svg { max-width: 100%; height: auto; }
+.table { display: block; overflow-x: auto; }
+@media (max-width: 600px) { body { font-size: 1rem; } .pp-definition, .pp-exemple, .pp-solution { padding: .6rem .8rem; } }
+/* Les figures du cours restent lisibles sur mobile ; les cadres papier deviennent une consigne. */
+.pp-figure { margin: 1.2rem 0; text-align: center; }
+.pp-figure img { width: 100%; max-width: 760px; }
+.pp-figure p { font-size: .88rem; color: #52626b; }
+.pp-workspace { border: 1px dashed #9aa9b2; padding: .7rem 1rem; margin: 1rem 0; color: #52626b; }
+h3 { font-size: 1.15rem; }
+@media (max-width: 600px) {
+  main { min-width: 0; }
+  .math.display { overflow-x: auto; max-width: 100%; }
+}
+
+/* MathJax peut dépasser une colonne étroite : défilement local, jamais de page élargie. */
+.math.display { display: block; max-width: 100%; overflow-x: auto; }
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: .2rem; }
+.pp-diagram { overflow-x: auto; }
+/* Le MathML d'accessibilité est masqué par clip mais garde sa taille : sans cette
+   réduction, il crée une barre de défilement parasite sous les formules en ligne.
+   Il reste lu par les lecteurs d'écran. */
+.math mjx-assistive-mml { width: 1px !important; height: 1px !important; }
+@media (max-width: 600px) {
+  /* padding-inline-end : laisse place au débord des flèches de vecteur (z, y). */
+  .math.inline { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle; padding-inline-end: .15em; }
+  .pp-diagram img { min-width: 520px; }
+  .pp-figure::after { content: "Faire défiler le schéma horizontalement pour le lire en entier."; display: block; font-size: .8rem; color: #52626b; }
+}
+
+.pp-activite { border: 1px solid #367f7a; border-left: 4px solid #367f7a; border-radius: 6px; background: #f2f8f6; padding: .8rem 1rem; margin: 1.2rem 0; }
+.pp-niveau { display: block; font-size: .75rem; font-weight: normal; color: #6c767a; margin-top: .25rem; }
+
+body{max-width:46rem;margin:1rem auto;padding:0 1rem}.apercu{background:#fde8e8;padding:.6rem;border-radius:.4rem}li{margin:.4rem 0}</style></head><body><h1>Ressources de cours — version élève</h1><p>Chaque ressource est proposée en page web (lisible sur téléphone) et en PDF imprimable.</p><section><h2>BTS CPRP — deuxième année · Conception Préliminaire</h2><h3>Résistance des matériaux</h3><ul><li><strong>Résistance des matériaux</strong> — version 01.0, 2026-11-30 — <a href="meca-gen-rdm/cours.html">Page web</a> · <a href="meca-gen-rdm/cours.pdf">PDF</a></li><li><strong>TD 01 — Traction et compression</strong> — version 01.0, 2026-11-30 — <a href="td-rdm-01/cours.html">Page web</a> · <a href="td-rdm-01/cours.pdf">PDF</a></li><li><strong>TD 02 — Torsion : vérifier un arbre</strong> — version 01.0, 2026-11-30 — <a href="td-rdm-02/cours.html">Page web</a> · <a href="td-rdm-02/cours.pdf">PDF</a></li><li><strong>TD 03 — Torsion : dimensionner une barre</strong> — version 01.0, 2026-11-30 — <a href="td-rdm-03/cours.html">Page web</a> · <a href="td-rdm-03/cours.pdf">PDF</a></li><li><strong>TD 04 — Flexion : vérifier et dimensionner une poutre console</strong> — version 01.0, 2026-11-30 — <a href="td-rdm-04/cours.html">Page web</a> · <a href="td-rdm-04/cours.pdf">PDF</a></li><li><strong>TD 05 — Plongeoir : choisir le modèle et le matériau</strong> — version 01.0, 2026-11-30 — <a href="td-rdm-05/cours.html">Page web</a> · <a href="td-rdm-05/cours.pdf">PDF</a></li><li><strong>TD 06 — Exploiter des simulations : Solar Impulse et bielle</strong> — version 01.0, 2026-11-30 — <a href="td-rdm-06/cours.html">Page web</a> · <a href="td-rdm-06/cours.pdf">PDF</a></li></ul></section></body></html>
