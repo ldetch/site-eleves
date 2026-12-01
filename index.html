@@ -28,4 +28,116 @@ h2{font-size:1.45rem;margin:2.2rem 0 .8rem;padding-bottom:.25rem;border-bottom:1
 .btn:hover,.btn:focus{background:#0f4258;color:#fff}
 .foot{margin-top:2.2rem;font-size:.85rem;color:var(--muted);border-top:1px solid #d5e0e6;padding-top:.8rem}
 @media (max-width:600px){h1{font-size:1.6rem}.wrap{padding:1rem .9rem 2rem}.btns{width:100%}.btn{flex:1;text-align:center}}
-</style></head><body><div class="wrap"><h1>Ressources de cours</h1><p class="sub">Version élève</p><p class="intro">Chaque ressource est proposée en page web, lisible sur téléphone, et en PDF imprimable. Dans chaque séquence, le cours précède les travaux dirigés (TD) dans l'ordre de travail.</p><section><h2>BTS CPRP — deuxième année · Conception Préliminaire</h2><div class="seq"><h3>Résistance des matériaux</h3><div class="res"><span class="tag cours">Cours</span><div class="t"><strong>Résistance des matériaux</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="meca-gen-rdm/cours.html">Page web</a><a class="btn" href="meca-gen-rdm/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 01</span><div class="t"><strong>TD 01 — Traction et compression</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-01/cours.html">Page web</a><a class="btn" href="td-rdm-01/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 02</span><div class="t"><strong>TD 02 — Torsion : vérifier un arbre</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-02/cours.html">Page web</a><a class="btn" href="td-rdm-02/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 03</span><div class="t"><strong>TD 03 — Torsion : dimensionner une barre</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-03/cours.html">Page web</a><a class="btn" href="td-rdm-03/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 04</span><div class="t"><strong>TD 04 — Flexion : vérifier et dimensionner une poutre console</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-04/cours.html">Page web</a><a class="btn" href="td-rdm-04/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 05</span><div class="t"><strong>TD 05 — Plongeoir : choisir le modèle et le matériau</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-05/cours.html">Page web</a><a class="btn" href="td-rdm-05/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 06</span><div class="t"><strong>TD 06 — Exploiter des simulations : Solar Impulse et bielle</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-06/cours.html">Page web</a><a class="btn" href="td-rdm-06/cours.pdf">PDF</a></div></div></div></section><section><h2>BTS CPRP — première année · Conception Préliminaire et Atelier Professionnel</h2><div class="seq"><h3>Statistiques : résumer, comparer, décider</h3><div class="res"><span class="tag cours">Cours</span><div class="t"><strong>Statistiques : résumer, comparer, décider</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="stats-cprp/cours.html">Page web</a><a class="btn" href="stats-cprp/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 01</span><div class="t"><strong>TD 01 — Résumer une série</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="td-stats-01/cours.html">Page web</a><a class="btn" href="td-stats-01/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 02</span><div class="t"><strong>TD 02 — Mesurer la dispersion</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="td-stats-02/cours.html">Page web</a><a class="btn" href="td-stats-02/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 03</span><div class="t"><strong>TD 03 — Décider et se tromper</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="td-stats-03/cours.html">Page web</a><a class="btn" href="td-stats-03/cours.pdf">PDF</a></div></div></div></section><p class="foot">Les corrigés ne sont pas publiés sur ce site.</p></div></body></html>
+
+.sommaire{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0 0}
+.sommaire a{flex:1 1 12rem;text-decoration:none;text-align:center;font-weight:700;font-size:1.05rem;color:#fff;
+ background:var(--accent);border-radius:8px;padding:.6rem 1rem}
+.sommaire a.f-bts{--accent:#185a77}
+.sommaire a.f-sti2d{--accent:#8a4b12}
+.sommaire a.f-autres{--accent:#52626b}
+.maj{font-size:.85rem;color:var(--muted);margin:.7rem 0 0}
+.formation{border:2px solid var(--accent);border-radius:12px;background:var(--panel2);padding:1rem 1.2rem 1.4rem;margin:2.6rem 0 0}
+.f-bts{--accent:#185a77;--teal:#367f7a;--panel2:#f2f8f6;--line:#d5e0e6}
+.f-sti2d{--accent:#8a4b12;--teal:#b0701f;--panel2:#fdf7ee;--line:#ead9c0}
+.f-autres{--accent:#52626b;--teal:#52626b;--panel2:#f6f7f8;--line:#d5e0e6}
+.formation h2{background:var(--accent);color:#fff;border:0;border-radius:8px;margin:-.2rem 0 .8rem;padding:.5rem 1rem}
+.formation .seq{background:#fff}
+.vue{margin:.4rem 0 0}
+.vue input{position:absolute;opacity:0;pointer-events:none}
+.vue label{display:inline-block;cursor:pointer;font-size:.88rem;font-weight:600;border:1px solid var(--accent);color:var(--accent);
+ border-radius:999px;padding:.25rem .9rem;margin:0 .4rem .4rem 0;background:#fff}
+.vue input:checked + label{background:var(--accent);color:#fff}
+.vue input:focus-visible + label{outline:3px solid #8fc1d6;outline-offset:2px}
+.year{margin:1.2rem 0 0}
+.year h3.annee{font-size:1.25rem;margin:0 0 .6rem;color:var(--teal)}
+.mats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));gap:.5rem;margin:0 0 1rem}
+.mat{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--teal);border-radius:6px;background:#fff;padding:.45rem .7rem}
+.mat strong{display:block;font-size:.92rem;color:var(--accent)}
+.mat small{color:var(--muted);font-size:.78rem}
+.mat.vide{border-color:var(--line);background:#f6f7f8;color:#8a979e;cursor:default}
+.mat.vide strong{color:#8a979e}
+h4.matiere{font-size:1.1rem;color:var(--accent);margin:1.2rem 0 .2rem}
+.formation .btn{border-color:var(--accent);color:var(--accent)}
+.formation .btn.main{background:var(--accent);color:#fff}
+.formation .tag{background:var(--accent)}
+.formation .tag.td{background:var(--teal)}
+details.seq{padding:0}
+details.seq>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem}
+details.seq>summary::-webkit-details-marker{display:none}
+details.seq>summary::before,details.mat-d>summary::before{content:"";flex:none;width:.55rem;height:.55rem;border-right:2px solid var(--accent);
+ border-bottom:2px solid var(--accent);transform:rotate(-45deg);transition:transform .15s}
+details[open]>summary::before{transform:rotate(45deg)}
+details.seq>summary h3{margin:0;font-size:1.15rem;flex:1;min-width:0}
+details.seq>summary .n{font-size:.8rem;color:var(--muted);white-space:nowrap}
+details.seq>summary:focus-visible,details.mat-d>summary:focus-visible{outline:3px solid #8fc1d6;outline-offset:2px}
+details.seq[open]>summary{border-bottom:1px solid var(--line)}
+details.seq>.res{margin:0 1rem}
+details.seq>.res:last-child{margin-bottom:.3rem}
+details.mat-d>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.6rem}
+details.mat-d>summary::-webkit-details-marker{display:none}
+details.mat-d>summary h4{margin:1.2rem 0 .2rem}
+.outils{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0 0}
+.outils input{flex:1 1 16rem;font:inherit;font-size:1rem;padding:.55rem .8rem;border:1px solid #b9c8d0;border-radius:8px;background:#fff;color:var(--ink)}
+.outils input:focus{outline:3px solid #8fc1d6;border-color:var(--accent)}
+.outils button{font:inherit;font-size:.88rem;font-weight:600;border:1px solid #185a77;color:#185a77;background:#fff;border-radius:6px;padding:.4rem .8rem;cursor:pointer}
+.outils button:hover{background:#185a77;color:#fff}
+#qs{font-size:.85rem;color:var(--muted);margin:.4rem 0 0;min-height:1.2rem}
+body.searching .year:not([hidden]){display:block !important}
+body.searching .mats,body.searching .vue>input,body.searching .vue>label{display:none}
+[hidden]{display:none !important}
+@media (max-width:600px){.formation{padding:.8rem .7rem 1.1rem}details.seq>summary{flex-wrap:wrap}details.seq>summary .n{flex-basis:100%;padding-left:1.15rem}}
+#v-bts-cprp-1:checked ~ .years .year:not(.y1){display:none}#v-bts-cprp-2:checked ~ .years .year:not(.y2){display:none}#v-sti2d-1:checked ~ .years .year:not(.y1){display:none}#v-sti2d-2:checked ~ .years .year:not(.y2){display:none}</style></head><body><div class="wrap"><h1>Ressources de cours</h1><p class="sub">Version élève</p><p class="intro">Chaque ressource est proposée en page web, lisible sur téléphone, et en PDF imprimable. Dans chaque séquence, le cours précède les travaux dirigés (TD) dans l'ordre de travail.</p><nav class="sommaire" aria-label="Formations"><a class="f-bts" href="#bts-cprp">BTS CPRP</a><a class="f-sti2d" href="#sti2d">STI2D</a></nav><p class="maj">Site mis à jour le 1er décembre 2026. La version et la date de chaque ressource sont indiquées sous son titre.</p><section class="formation f-bts" id="bts-cprp"><h2>BTS CPRP</h2><div class="vue"><input type="radio" name="v-bts-cprp" id="v-bts-cprp-1"><label for="v-bts-cprp-1">CPRP 1</label><input type="radio" name="v-bts-cprp" id="v-bts-cprp-2"><label for="v-bts-cprp-2">CPRP 2</label><input type="radio" name="v-bts-cprp" id="v-bts-cprp-0" checked><label for="v-bts-cprp-0">CPRP 1 et CPRP 2</label><div class="years"><div class="year y1" id="bts-cprp-annee-1"><h3 class="annee">CPRP 1</h3><div class="mats"><span class="mat vide"><strong>Atelier professionnel</strong><small>bientôt</small></span><span class="mat vide"><strong>Conception préliminaire</strong><small>bientôt</small></span><span class="mat vide"><strong>Procédés industriels</strong><small>bientôt</small></span><span class="mat vide"><strong>Accompagnement technique</strong><small>bientôt</small></span><a class="mat" href="#bts-cprp-annee-1-transversal"><strong>Transversal</strong><small>1 séquence</small></a></div><details class="mat-d" id="bts-cprp-annee-1-transversal" open><summary><h4 class="matiere">Transversal</h4></summary><details class="seq"><summary><h3>Statistiques : résumer, comparer, décider</h3><span class="n">1 cours · 3 TD</span></summary><div class="res"><span class="tag cours">Cours</span><div class="t"><strong>Statistiques : résumer, comparer, décider</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="stats-cprp/cours.html">Page web</a><a class="btn" href="stats-cprp/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 01</span><div class="t"><strong>TD 01 — Résumer une série</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="td-stats-01/cours.html">Page web</a><a class="btn" href="td-stats-01/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 02</span><div class="t"><strong>TD 02 — Mesurer la dispersion</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="td-stats-02/cours.html">Page web</a><a class="btn" href="td-stats-02/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 03</span><div class="t"><strong>TD 03 — Décider et se tromper</strong><span>Version 01.0 · 1er décembre 2026</span></div><div class="btns"><a class="btn main" href="td-stats-03/cours.html">Page web</a><a class="btn" href="td-stats-03/cours.pdf">PDF</a></div></div></details></details></div><div class="year y2" id="bts-cprp-annee-2"><h3 class="annee">CPRP 2</h3><div class="mats"><span class="mat vide"><strong>Atelier professionnel</strong><small>bientôt</small></span><a class="mat" href="#bts-cprp-annee-2-conception-preliminaire"><strong>Conception préliminaire</strong><small>1 séquence</small></a><span class="mat vide"><strong>Procédés industriels</strong><small>bientôt</small></span><span class="mat vide"><strong>Accompagnement technique</strong><small>bientôt</small></span><span class="mat vide"><strong>Transversal</strong><small>bientôt</small></span></div><details class="mat-d" id="bts-cprp-annee-2-conception-preliminaire" open><summary><h4 class="matiere">Conception préliminaire</h4></summary><details class="seq"><summary><h3>Résistance des matériaux</h3><span class="n">1 cours · 6 TD</span></summary><div class="res"><span class="tag cours">Cours</span><div class="t"><strong>Résistance des matériaux</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="meca-gen-rdm/cours.html">Page web</a><a class="btn" href="meca-gen-rdm/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 01</span><div class="t"><strong>TD 01 — Traction et compression</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-01/cours.html">Page web</a><a class="btn" href="td-rdm-01/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 02</span><div class="t"><strong>TD 02 — Torsion : vérifier un arbre</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-02/cours.html">Page web</a><a class="btn" href="td-rdm-02/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 03</span><div class="t"><strong>TD 03 — Torsion : dimensionner une barre</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-03/cours.html">Page web</a><a class="btn" href="td-rdm-03/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 04</span><div class="t"><strong>TD 04 — Flexion : vérifier et dimensionner une poutre console</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-04/cours.html">Page web</a><a class="btn" href="td-rdm-04/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 05</span><div class="t"><strong>TD 05 — Plongeoir : choisir le modèle et le matériau</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-05/cours.html">Page web</a><a class="btn" href="td-rdm-05/cours.pdf">PDF</a></div></div><div class="res"><span class="tag td">TD 06</span><div class="t"><strong>TD 06 — Exploiter des simulations : Solar Impulse et bielle</strong><span>Version 01.0 · 30 novembre 2026</span></div><div class="btns"><a class="btn main" href="td-rdm-06/cours.html">Page web</a><a class="btn" href="td-rdm-06/cours.pdf">PDF</a></div></div></details></details></div></div></div></section><section class="formation f-sti2d" id="sti2d"><h2>STI2D</h2><div class="vue"><input type="radio" name="v-sti2d" id="v-sti2d-1"><label for="v-sti2d-1">Première</label><input type="radio" name="v-sti2d" id="v-sti2d-2"><label for="v-sti2d-2">Terminale</label><input type="radio" name="v-sti2d" id="v-sti2d-0" checked><label for="v-sti2d-0">Première et Terminale</label><div class="years"><div class="year y1" id="sti2d-premiere"><h3 class="annee">Première</h3><p class="mat vide" style="padding:.5rem .8rem"><small>bientôt</small></p></div><div class="year y2" id="sti2d-terminale"><h3 class="annee">Terminale</h3><div class="mats"><span class="mat vide"><strong>EE</strong><small>bientôt</small></span><span class="mat vide"><strong>ITEC</strong><small>bientôt</small></span><span class="mat vide"><strong>SIN</strong><small>bientôt</small></span></div></div></div></div></section><p class="foot">Les corrigés ne sont pas publiés sur ce site.</p></div><script>
+(function(){
+var norm=function(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()};
+var seqs=[].slice.call(document.querySelectorAll('details.seq'));
+var mats=[].slice.call(document.querySelectorAll('details.mat-d'));
+var res=[].slice.call(document.querySelectorAll('.res'));
+var forms=[].slice.call(document.querySelectorAll('section.formation'));
+var years=[].slice.call(document.querySelectorAll('.year'));
+res.forEach(function(r){
+ var s=r.closest('details.seq'),m=r.closest('details.mat-d'),f=r.closest('section.formation'),y=r.closest('.year');
+ r._h=norm([r.textContent,s?s.querySelector('h3').textContent:'',m?m.querySelector('h4').textContent:'',
+  y&&y.querySelector('h3.annee')?y.querySelector('h3.annee').textContent:'',f?f.querySelector('h2').textContent:''].join(' '));
+});
+var bar=document.createElement('div');bar.className='outils';
+var q=document.createElement('input');q.type='search';q.id='q';q.autocomplete='off';
+q.placeholder='Rechercher une ressource : titre, TD, matière…';q.setAttribute('aria-label','Rechercher une ressource');
+var b1=document.createElement('button');b1.type='button';b1.textContent='Tout déplier';
+var b2=document.createElement('button');b2.type='button';b2.textContent='Tout replier';
+var st=document.createElement('p');st.id='qs';st.setAttribute('aria-live','polite');
+bar.appendChild(q);bar.appendChild(b1);bar.appendChild(b2);
+var first=forms[0];if(first){first.parentNode.insertBefore(bar,first);first.parentNode.insertBefore(st,first)}
+var saved=null;
+function setAll(list,v){list.forEach(function(d){d.open=v})}
+b1.onclick=function(){setAll(seqs,true);setAll(mats,true)};
+b2.onclick=function(){setAll(seqs,false)};
+function run(){
+ var terms=norm(q.value).split(/\s+/).filter(Boolean);
+ if(!terms.length){
+  document.body.classList.remove('searching');
+  [].concat(res,seqs,mats,years,forms).forEach(function(e){e.hidden=false});
+  if(saved){seqs.forEach(function(d,i){d.open=saved.s[i]});mats.forEach(function(d,i){d.open=saved.m[i]});saved=null}
+  st.textContent='';return;
+ }
+ if(!saved)saved={s:seqs.map(function(d){return d.open}),m:mats.map(function(d){return d.open})};
+ document.body.classList.add('searching');
+ var n=0;
+ res.forEach(function(r){var ok=terms.every(function(t){return r._h.indexOf(t)>-1});r.hidden=!ok;if(ok)n++});
+ seqs.forEach(function(d){var v=d.querySelector('.res:not([hidden])');d.hidden=!v;d.open=!!v});
+ mats.forEach(function(d){var v=d.querySelector('.res:not([hidden])');d.hidden=!v;d.open=!!v});
+ years.forEach(function(y){y.hidden=!y.querySelector('.res:not([hidden])')});
+ forms.forEach(function(f){f.hidden=!f.querySelector('.res:not([hidden])')});
+ st.textContent=n?(n+(n>1?' ressources trouvées':' ressource trouvée')):'Aucune ressource ne correspond à cette recherche.';
+}
+q.addEventListener('input',run);
+function openFor(h){
+ if(!h||h.length<2)return;var el=document.getElementById(decodeURIComponent(h.slice(1)));if(!el)return;
+ var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement?d.parentElement.closest('details'):null}
+ if(el.tagName==='DETAILS')el.open=true;
+ el.scrollIntoView();
+}
+window.addEventListener('hashchange',function(){openFor(location.hash)});
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a.mat'):null;if(a)setTimeout(function(){openFor(a.getAttribute('href'))},0)});
+openFor(location.hash);
+})();
+</script></body></html>
