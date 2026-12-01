@@ -31,3 +31,8 @@ mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: h
 }
 .pp-activite { border: 1px solid #367f7a; border-left: 4px solid #367f7a; border-radius: 6px; background: #f2f8f6; padding: .8rem 1rem; margin: 1.2rem 0; }
 .pp-niveau { display: block; font-size: .75rem; font-weight: normal; color: #6c767a; margin-top: .25rem; }
+
+.pp-tableau table { border-collapse: collapse; margin: 1rem auto; }
+.pp-tableau th, .pp-tableau td { border: 1px solid #7d8f99; padding: .55rem .8rem; text-align: center; min-width: 3.2rem; }
+.pp-tableau th { background: #eaf1f4; }
+.pp-tableau td:empty::after { content: "\00a0"; display: inline-block; min-height: 1.6rem; }
