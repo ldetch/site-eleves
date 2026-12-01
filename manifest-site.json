@@ -42,24 +42,56 @@
       "title": "TD 06 — Exploiter des simulations : Solar Impulse et bielle",
       "version": "01.0",
       "revision-date": "2026-11-30"
+    },
+    {
+      "id": "stats-cprp",
+      "title": "Statistiques : résumer, comparer, décider",
+      "version": "01.0",
+      "revision-date": "2026-12-01"
+    },
+    {
+      "id": "td-stats-01",
+      "title": "TD 01 — Résumer une série",
+      "version": "01.0",
+      "revision-date": "2026-12-01"
+    },
+    {
+      "id": "td-stats-02",
+      "title": "TD 02 — Mesurer la dispersion",
+      "version": "01.0",
+      "revision-date": "2026-12-01"
+    },
+    {
+      "id": "td-stats-03",
+      "title": "TD 03 — Décider et se tromper",
+      "version": "01.0",
+      "revision-date": "2026-12-01"
     }
   ],
   "files_sha256": {
-    "index.html": "6dd375a0987be9acf359101313b22f690868cb5bd1269b41dbe28f9ddb5f48d5",
+    "index.html": "ba63ff9209ff2f7d15ccb3bb6f60e54eacf58d0e837db7631e76c196403cd6d6",
     "meca-gen-rdm/cours.html": "bfc8fd0a38581b0e6c843f4ae2677cb19ce88ba098792de767af05f6b35e349e",
-    "meca-gen-rdm/cours.pdf": "0c88e6c98b6056512a03c98b157698923115f8e2da8996e4fd9d561bd8708f4d",
+    "meca-gen-rdm/cours.pdf": "82623de66187ffaf039f05d00a29e630755dad715ff57e4568569cf21775434a",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+    "stats-cprp/cours.html": "aea6dff7dc5ea37010ddcba99b0eb37545de6fd3da495b89d7652f66d1f4fd81",
+    "stats-cprp/cours.pdf": "4acc86b0a9993e3971c7efa2f73be19bd0ee4948e6c27b48af51258a58416e3e",
     "td-rdm-01/cours.html": "3033ccb96cec2e51f4f5eb331ecd839d12e3485aaad4564c43834effa50146dd",
-    "td-rdm-01/cours.pdf": "c5e6d25f3315743233afb4178966c30bf109a9a00721ab70bc0e3b9d5d2b87b1",
+    "td-rdm-01/cours.pdf": "d518ef4f3b4eb56bf184099e905c1b9252839e039109a9fe380d832cb5afcc6b",
     "td-rdm-02/cours.html": "0fb2445f2a7a13f91432f40120db29a0341b7cb14d0ea9a3e112ed0a7f88a398",
-    "td-rdm-02/cours.pdf": "587b51a85eda08b5b590d3d95b50dbd3f693899c49549a3151334b26c882c295",
+    "td-rdm-02/cours.pdf": "3c3964985f5268d7dbbbe0dafe8ef40920510167ca70853f2beeb9f068d55564",
     "td-rdm-03/cours.html": "56c42921ac8e374b97e085783616b77a07b7e609a6373e7bec0336c30df16861",
-    "td-rdm-03/cours.pdf": "ba21865c8f9aa8bfc742efeff776c411826a37fbb3310373273ff41e70b2e74a",
+    "td-rdm-03/cours.pdf": "06b51e13a6dd02ee59ed51dfb54e1d88aef5d8becbdf4a7179913cae688b7715",
     "td-rdm-04/cours.html": "7b06dc22906854795309619d7adc8c73483c028bb3880b21bdd5703862370c07",
-    "td-rdm-04/cours.pdf": "ca8323fdd1aa89e687f8b04fa2d19ac5244d5af07d0844a9a0646be6afe0ebc5",
+    "td-rdm-04/cours.pdf": "8984f9957ee26bd955ea555ad7f01e04808a0049fb7934765317de5a131318f6",
     "td-rdm-05/cours.html": "da6f3b07ab55bf574af07214782d44797400e702d26227d2122ab437183ece77",
-    "td-rdm-05/cours.pdf": "73097326d4f454bb6695a4a3529dc67e3d95b3dd32699f7e51fc083a040716f8",
+    "td-rdm-05/cours.pdf": "410cf320188fe34e8c182a4b2a5528a0ca44787d40cf7f1c8f8a87e501e0760d",
     "td-rdm-06/cours.html": "616a4fefddd47dbb99370b4d3f8adb1a2b9c106e2a9705f93bee32d7b2760c70",
-    "td-rdm-06/cours.pdf": "f49ce870d6fe95a30f952cbfc1492879b3b26096ec1a9f299bdfc45266580c0f"
+    "td-rdm-06/cours.pdf": "7ccd91723bb8cab48cd09ac035520a9c9d1a7f48436f66307be383a328521a2e",
+    "td-stats-01/cours.html": "0190133a598f5243cc5265fd93a22f4ed7c605d663464d910dcf6dc002ed5a23",
+    "td-stats-01/cours.pdf": "6934583387dc1b7116bfba8dcdb8778b2a6336a3ea7030f3f3c903c0444da938",
+    "td-stats-02/cours.html": "b5653c042ffafa373bdb7bf8d0469194ccb2228ebc152e5fb993bf24763028de",
+    "td-stats-02/cours.pdf": "88a4717d7d1372ddefe0742160dc2d0b8953fb42f4866e7ec1f9c18c2e30534a",
+    "td-stats-03/cours.html": "bbffc1886a74b8b2b59a675c2fa0308746e20021ef8fb6698006b94a5501d582",
+    "td-stats-03/cours.pdf": "b63b5a1d426bacb2543056f65e2cc2d58e4362ac33a1d3f66674bac053fd1201"
   }
 }
