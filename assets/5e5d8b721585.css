@@ -27,7 +27,7 @@ mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: h
 
 .math.inline { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle; padding-inline-end: .15em; }
 .pp-diagram img { min-width: 520px; }
-.pp-figure::after { content: "Faire défiler le schéma horizontalement pour le lire en entier."; display: block; font-size: .8rem; color: #52626b; }
+.pp-figure::after { content: "Faire défiler le schéma horizontalement, ou le toucher pour l'agrandir."; display: block; font-size: .8rem; color: #52626b; }
 }
 .pp-activite { border: 1px solid #367f7a; border-left: 4px solid #367f7a; border-radius: 6px; background: #f2f8f6; padding: .8rem 1rem; margin: 1.2rem 0; }
 .pp-niveau { display: block; font-size: .75rem; font-weight: normal; color: #6c767a; margin-top: .25rem; }
