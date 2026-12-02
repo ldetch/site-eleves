@@ -3,6 +3,60 @@
   "mathjax": "cdn",
   "resources": [
     {
+      "id": "26-statique",
+      "title": "Actions mécaniques et statique",
+      "version": "06.4",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-01",
+      "title": "TD 01 — Identifier les actions mécaniques",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-02",
+      "title": "TD 02 — Poids, pression et ressort",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-03",
+      "title": "TD 03 — Moments et bras de levier",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-04",
+      "title": "TD 04 — Isolement et BAME",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-05",
+      "title": "TD 05 — Appliquer le PFS",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-06",
+      "title": "TD 06 — Actions transmissibles par les liaisons",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-07",
+      "title": "TD 07 — Monte-charge à vérin",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
+      "id": "td-statique-08",
+      "title": "TD 08 — Synthèse : bridage d’une pièce",
+      "version": "01.1",
+      "revision-date": "2026-12-02"
+    },
+    {
       "id": "meca-gen-rdm",
       "title": "Résistance des matériaux",
       "version": "01.0",
@@ -100,6 +154,8 @@
     }
   ],
   "files_sha256": {
+    "26-statique/cours.html": "93cdda717a6b6a1751974bc2bf7c4fc71ae722e6dcb7e7cf8cafad75504db577",
+    "26-statique/cours.pdf": "4c4680513da4800b109a774bb84224dafb42a3bad00f54697f6d5cb6790cd5c3",
     "assets/03dfe1fbce92.js": "03dfe1fbce92a9f17fcd1a1501213bd820d050ab085c338419ab06a3631c9459",
     "assets/3a9d3a075d73.js": "3a9d3a075d732cd19f26e197e63fad28ff7751b708fc29423ac9af3007d2b89b",
     "assets/3ba42a6c2a25.js": "3ba42a6c2a25993b79d214197b79fdd066cc005d58a4ce674faec563222a41a6",
@@ -118,7 +174,7 @@
     "assets/e17a1d816e13.js": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9",
     "assets/eb107f4ee765.js": "eb107f4ee765de9fc32bf505604886fc9b50b4821e186db8e86f896873816b2c",
     "favicon.svg": "0ade7373652b9c2fff98ab2beaeeb10ba3d112bf511d2d88f75f3dbbf1dacd6f",
-    "index.html": "1badda2db60bba95ed73bd15949bdccd022a25365b5e7d240cc2d8beec3edfec",
+    "index.html": "3a721a479d47d7e6907f436985e0d7f88063c59809b927a7ad21b2ca7aaa685e",
     "meca-gen-rdm/cours.html": "a8332f4abc227610b9d32314929f2fe8e03c93ffaae7111d11aa4224947dfd00",
     "meca-gen-rdm/cours.pdf": "d413d3715d306d2f089fa9e81be4e6f04e2c339d181128f49286c874e9cca7d3",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
@@ -138,6 +194,22 @@
     "td-rdm-05/cours.pdf": "86913e0e5d3fecdffeb29027f9ad9fc7eebffdb3fde1cacabbe7ec732bd0b024",
     "td-rdm-06/cours.html": "5d676abf9af60287abd274d2b5509f6c6625bf607aa0db310a5cb415412ecb4e",
     "td-rdm-06/cours.pdf": "5d5c7e6727e7262f029792aaf61a0eee418780739995fca7d62ccc0ced2d825c",
+    "td-statique-01/cours.html": "f73740baa80bbc51da078dd5839da8eb2dc540fc7a0786ecffb3cadebed5b716",
+    "td-statique-01/cours.pdf": "128b320c3441332d635c0f0ac14a88f5e34747da40af1d67afeb9d678e74daaf",
+    "td-statique-02/cours.html": "5ae033027fe55161f91a2e692c1bac717765e06ccc21b4f5a48b1e519164147b",
+    "td-statique-02/cours.pdf": "6c7613418bac4385be27e80b5bfb1e3113363e8aa6ea34c2799aca56c342ab6c",
+    "td-statique-03/cours.html": "0951905a5dd0773fde8aeaa656fa5cfc87406e28494d84e57112a8f6aadfaeea",
+    "td-statique-03/cours.pdf": "ad5c28a383a5d2eb73a40e23f33cad049845259d6ea095cce95a5bbf5ab0e8b8",
+    "td-statique-04/cours.html": "51626dfc1848b82adddb51d34ac7a39d126febfbebeed302eda8c7d9bc55044c",
+    "td-statique-04/cours.pdf": "c50a8a1ba9e3a932efe710cf5496326f37384ab69c10e4d7ffced1e5e05ec757",
+    "td-statique-05/cours.html": "7e1be5940eafcdcf80e3d3e7d76474e2aea711c20a0e3461b08cdd5b03875ca6",
+    "td-statique-05/cours.pdf": "9546d715f66700f6fa92e3f0cefc346b5891087f12a36553ab5720a1f0a2b06a",
+    "td-statique-06/cours.html": "f2d014f71026c9607e8a91d695b8ed7557a49cc95f7b54f93105448ad8c8ffb9",
+    "td-statique-06/cours.pdf": "c728fd0e2cb2a216cc277e424856ad79b062ec1012963c0991c740bb11457141",
+    "td-statique-07/cours.html": "395fd96f9c3d0a1461f1b5ebae96bc61bad69aa550ebd99931f3ab1ce68f8d1a",
+    "td-statique-07/cours.pdf": "281e75f0999bfecc5eefb84c00cd8dac4c234b168999f3ba13ffe5aaaeceb344",
+    "td-statique-08/cours.html": "49eb3a7cb119dfda9cebede3ea5230fd6e3bec1864ade58863da041e7c49a66e",
+    "td-statique-08/cours.pdf": "95ed081cc8cddf8c5c5fe83b232ec56ee2aede4ef41659270287c0eecb1b30ae",
     "td-stats-01/cours.html": "5eb127f584d25fc90e08316c7a873e2d892f117813f20e29af6bb03f669df3f4",
     "td-stats-01/cours.pdf": "e86a94fbd6731ddd451f42e24f65d608c2bf2f6a3cf93dd9fc4fa96b87533729",
     "td-stats-02/cours.html": "2d4093825062ae1e840fe4dc15c343e958908404142dcdda94f781ae0ff57b3c",
