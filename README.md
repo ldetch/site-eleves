@@ -1,6 +1,6 @@
 # Ressources de cours — version élève
 
-Pages web et PDF des séquences de cours et TD du BTS CPRP : Unités, conversions et ordres de grandeur et Trigonométrie en production et métrologie (première année, avec fiche de synthèse ; diaporama pour Unités et Trigonométrie), Actions mécaniques et statique, Fabriquer un pivot (première année), Résistance des matériaux, Stocks et contrôle (deuxième année) et Statistiques.
+Pages web et PDF des séquences de cours et TD du BTS CPRP : Unités, conversions et ordres de grandeur et Trigonométrie en production et métrologie (première année), Actions mécaniques et statique, Liaisons cinématiques, Fabriquer un pivot, Statistiques (première année), Résistance des matériaux et Stocks et contrôle (deuxième année). Chaque séquence a sa fiche de synthèse illustrée de 2 pages ; diaporama pour Unités et Trigonométrie.
 
 - Ouvrir `index.html` (ou la page GitHub Pages du dépôt) pour la liste des ressources.
 - Chaque ressource existe en page web et en PDF imprimable.

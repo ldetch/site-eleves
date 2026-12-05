@@ -40,3 +40,7 @@ mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: h
 .pp-figure.pp-compact .pp-diagram { text-align: center; }
 .pp-figure.pp-compact .pp-diagram img { display: inline-block; height: auto; min-width: 0; }
 @media (max-width: 600px) { .pp-figure.pp-compact .pp-diagram img { min-width: 0; } .pp-figure.pp-compact::after { display: none; } }
+
+.pp-formule { border: 3px solid #c8650a; background: #fdf0e1; border-radius: 6px; padding: .7rem 1rem; margin: 1rem 0; text-align: center; font-size: 1.08em; }
+.pp-duo { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; align-items: start; margin: 1rem 0; }
+@media (max-width: 600px) { .pp-duo { grid-template-columns: 1fr; } }
