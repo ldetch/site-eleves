@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>TD 04 — Ordres de grandeur et défis</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+</style>
+
+
+<script src="../assets/e17a1d816e13.js"></script>
+<script src="../assets/3ba42a6c2a25.js" type="module"></script>
+<script src="../assets/749ce77dfc9b.js" type="module"></script>
+<script src="../assets/eb107f4ee765.js" type="module"></script>
+<script src="../assets/4d50586b1847.js"></script>
+<script src="../assets/41181eeec6d7.js"></script>
+<script src="../assets/69098e105d99.js"></script>
+<style type="text/css">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;white-space:normal;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style>
+<link rel="stylesheet" href="../assets/b67740617612.css">
+<script src="../assets/d2ea6c1e0cab.js"></script>
+<link rel="stylesheet" href="../assets/a4dcc0b722b5.css">
+<link rel="stylesheet" href="../assets/b882a3055f62.css">
+<script src="../assets/03dfe1fbce92.js"></script>
+<link rel="stylesheet" href="../assets/6d3f62d4d179.css">
+<style type="text/css">body:not(.glightbox-mobile) div.gslide div.gslide-description,
+body:not(.glightbox-mobile) div.gslide-description .gslide-title,
+body:not(.glightbox-mobile) div.gslide-description .gslide-desc {
+color: var(--quarto-body-color);
+background-color: var(--quarto-body-bg);
+}
+body:not(.glightbox-mobile) div.gslide-media {
+background-color: var(--quarto-body-bg);
+}
+.goverlay {
+background: rgba(0, 0, 0, 0.7);
+}
+div.gslide-description .gslide-title {
+margin-top: 0.25em;
+margin-bottom: 0.25em;
+font-weight: 500;
+font-family: inherit;
+}
+div.gslide-description .gslide-desc {
+padding-bottom: 0.5em;
+font-family: inherit;
+}
+</style>
+
+  <script src="../assets/599470321884.js"></script>
+  
+  <script>
+    (function () {
+      var script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src  = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js";
+      document.getElementsByTagName("head")[0].appendChild(script);
+    })();
+  </script>
+
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/bf95d08b25b5.css">
+</head>
+
+<body class="quarto-light"><link rel="stylesheet" href="../assets/eb8b1244028f.css"><nav class="pp-nav" aria-label="Navigation du site"><a href="../index.html">&#8962; Accueil</a><span class="seqname">Unités, conversions et ordres de grandeur</span><span class="sp"></span><a class="prev" rel="prev" href="../td-unites-03/cours.html" title="Précédent : TD 03 — Aires, volumes et masses de pièces">&larr;<span class="lbl"> Précédent</span></a><a href="cours.pdf">PDF</a></nav><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="3">
+    <h2 id="toc-title">Dans cette ressource</h2>
+   
+  <ul>
+  <li><a href="#exercices" id="toc-exercices" class="nav-link active" data-scroll-target="#exercices">Exercices</a>
+  <ul class="collapse">
+  <li><a href="#activite-1" id="toc-activite-1" class="nav-link" data-scroll-target="#activite-1">Activité 1 — Estimer sans calculatrice</a></li>
+  <li><a href="#activite-2" id="toc-activite-2" class="nav-link" data-scroll-target="#activite-2">Activité 2 — Vraisemblable ou invraisemblable ?</a></li>
+  <li><a href="#activite-3" id="toc-activite-3" class="nav-link" data-scroll-target="#activite-3">Activité 3 — Combien de balles de tennis ?</a></li>
+  <li><a href="#activite-4" id="toc-activite-4" class="nav-link" data-scroll-target="#activite-4">Activité 4 — Les copeaux du tournage</a></li>
+  <li><a href="#activite-5" id="toc-activite-5" class="nav-link" data-scroll-target="#activite-5">Activité 5 — Trois défis</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">TD 04 — Ordres de grandeur et défis</h1>
+<p class="subtitle lead">Mathématiques et STI (co-animation) — BTS CPRP — première année</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Objectif.</strong> Estimer un ordre de grandeur avec la méthode de Fermi, repérer un résultat invraisemblable, puis réinvestir les unités dans des défis de logique et de géométrie.</p>
+<div class="pp-definition">
+<p><strong>Méthode de Fermi.</strong> 1) Poser le modèle ; 2) estimer chaque donnée (un chiffre, une puissance de 10) ; 3) calculer ; 4) conclure par un ordre de grandeur, juste à un facteur 2 ou 3 près. Repères utiles : <span class="math inline">\(1\ \mathrm{an}\simeq3\times10^{7}\ \mathrm{s}\)</span> ; <span class="math inline">\(1\ \mathrm{L}=1\ \mathrm{dm^{3}}\)</span> ; acier <span class="math inline">\(7{,}85\ \mathrm{g/cm^{3}}\)</span>.</p>
+</div>
+<p><strong>Parcours conseillé pour environ 1 h (hors QCM).</strong> Activités 1 et 2, puis une activité au choix parmi 3, 4 et 5 ; le QCM de bilan peut occuper un autre créneau.</p>
+<section id="exercices" class="level2">
+<h2 class="anchored" data-anchor-id="exercices">Exercices</h2>
+<section id="activite-1" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-1">Activité 1 — Estimer sans calculatrice</h3>
+<p><span class="pp-niveau">Niveau 2/5</span></p>
+<ol type="1">
+<li>Combien y a-t-il de secondes dans une année de 365 jours ? Donner le résultat en notation scientifique, puis le comparer à <span class="math inline">\(\pi\times10^{7}\)</span> (calcul exact avec les 365 jours).</li>
+<li>Une personne boit environ <span class="math inline">\(1{,}5\ \mathrm{L}\)</span> d’eau par jour. Estimer le volume d’eau bu en 80 ans, en litres puis en <span class="math inline">\(\mathrm{m^{3}}\)</span> (astuce de calcul mental : <span class="math inline">\(365\approx400\)</span>).</li>
+<li>Combien de bidons de <span class="math inline">\(5\ \mathrm{L}\)</span> cela représente-t-il ?</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-2" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-2">Activité 2 — Vraisemblable ou invraisemblable ?</h3>
+<p><span class="pp-niveau">Niveau 2/5</span></p>
+<p>Pour chaque affirmation, dire si elle est vraisemblable ; sinon, corriger en justifiant par un calcul d’ordre de grandeur.</p>
+<ol type="a">
+<li><p>« Un foret de <span class="math inline">\(10\ \mathrm{mm}\)</span> de diamètre et de <span class="math inline">\(100\ \mathrm{mm}\)</span> de long, en acier, pèse <span class="math inline">\(45\ \mathrm{kg}\)</span>. »</p></li>
+<li><p>« Une feuille de papier a une épaisseur de <span class="math inline">\(100\ \mathrm{mm}\)</span>. »</p></li>
+<li><p>« Une perceuse de <span class="math inline">\(700\ \mathrm{W}\)</span> qui fonctionne <span class="math inline">\(10\ \mathrm{min}\)</span> consomme <span class="math inline">\(7\ \mathrm{kWh}\)</span>. »</p></li>
+<li><p>« Un TGV roulant à <span class="math inline">\(300\ \mathrm{km/h}\)</span> parcourt environ <span class="math inline">\(83\ \mathrm{m}\)</span> chaque seconde. »</p></li>
+<li><p>« Un pneu de voiture est gonflé à <span class="math inline">\(2{,}2\ \mathrm{bar}\)</span>, soit <span class="math inline">\(220\,000\ \mathrm{Pa}\)</span>. »</p></li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-3" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-3">Activité 3 — Combien de balles de tennis ?</h3>
+<p><span class="pp-niveau">Niveau 3/5</span></p>
+<p>Estimer le nombre de balles de tennis (diamètre <span class="math inline">\(6{,}5\ \mathrm{cm}\)</span>) que l’on peut mettre, en vrac, dans votre salle de classe supposée vide. Suivre la méthode de Fermi et indiquer chaque hypothèse.</p>
+<p><em>Indices :</em> volume de la salle ; volume d’une balle (<span class="math inline">\(\frac{4}{3}\pi R^{3}\)</span>) ; des balles en vrac laissent du vide : elles occupent environ <span class="math inline">\(64\ \%\)</span> du volume.</p>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-4" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-4">Activité 4 — Les copeaux du tournage</h3>
+<p><span class="pp-niveau">Niveau 4/5</span></p>
+<p>En tournage, avec une coupe continue, le débit de matière enlevée est <span class="math inline">\(Q=V_c\times a_p\times f\)</span> (<span class="math inline">\(f\)</span> est le déplacement axial de l’outil à chaque tour), avec <span class="math inline">\(V_c\)</span> la vitesse de coupe, <span class="math inline">\(a_p\)</span> la profondeur de passe et <span class="math inline">\(f\)</span> l’avance par tour. On prend <span class="math inline">\(V_c=120\ \mathrm{m/min}\)</span>, <span class="math inline">\(a_p=2\ \mathrm{mm}\)</span> et <span class="math inline">\(f=0{,}2\ \mathrm{mm/tr}\)</span>.</p>
+<ol type="1">
+<li>Convertir <span class="math inline">\(V_c\)</span> en <span class="math inline">\(\mathrm{mm/min}\)</span>.</li>
+<li>Calculer <span class="math inline">\(Q\)</span> en <span class="math inline">\(\mathrm{mm^{3}/min}\)</span>, puis en <span class="math inline">\(\mathrm{cm^{3}/min}\)</span>.</li>
+<li>En déduire la masse de copeaux d’acier (<span class="math inline">\(7{,}85\ \mathrm{g/cm^{3}}\)</span>) produite par minute, puis par heure de coupe continue, en kg.</li>
+<li><strong>(Unités)</strong> Vérifier que la formule est homogène : quelle est l’unité de <span class="math inline">\(V_c\times a_p\times f\)</span> lorsque <span class="math inline">\(V_c\)</span> est en <span class="math inline">\(\mathrm{mm/min}\)</span> ? (<span class="math inline">\(f\)</span> est en mm par tour : on considère « tour » comme une grandeur sans dimension.)</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-5" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-5">Activité 5 — Trois défis</h3>
+<p><span class="pp-niveau">Niveau 3/5</span></p>
+<p><strong>Défi A — Le périmètre de l’escalier.</strong> Quel est le périmètre de la figure ci-dessous, sachant que tous les angles sont droits ? Seules trois longueurs sont données ; justifier la réponse sans mesurer.</p>
+<div id="schema-td04-escalier" class="pp-figure pp-compact">
+<div class="pp-diagram">
+<a href="figures/unites-cours/td-escalier.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure 5 — Schéma de principe : seules les cotes 5 cm, 4 cm et 6 cm sont utilisables ; ne rien mesurer sur le dessin."><img role="img" aria-label="Figure 5 — Schéma de principe : seules les cotes 5 cm, 4 cm et 6 cm sont utilisables ; ne rien mesurer sur le dessin." src="data:image/png;base64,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GWje0EQisQ+aOzj/4Iny8vJKSkqef/75jh071tXVjR079owzzrjrrrtc0QO0Bnl5ee+///7KlSuPOOKIEMLy5ctfffXVxMTEVvbXFHqgjSoqKpo1a9aLL74Yq3wI4cwzz5w+ffrIkSNb21dUbt0AzR6aFnnrZvz48XPnzt29e3enTp3+8TM2NDREIpEWfk9f6IE2GvrOnTtHo9Hy8vL33nvv448/Tk9PP++88zIzM//ic73wwgsvvfRSampqXV1dUlLS+PHjhw8fHkK44oorSktLd+zY8eyzz3bq1GnhwoV1dXWFhYWjRo3Ky8urqqp64oknfvvtt507d7Zr1+7hhx/OyMho9hMQBWhmhyw4f/2JysrKQgh9+/adMmXKokWLamtrP/3000GDBhUUFBxwbWNj42WXXTZo0KCdO3fGJkuWLGnXrl1xcXE0Gt21a9eUKVNCCA888MD9999fX18fjUa//fbbEMLMmTPHjx8fO6yhoeG0004bPHjwodh//wSBNhj65cuXhxC6dOkya9as+PCjjz4KISxevHj/a2fMmBFC+PLLL+OT66+/PoSwcuXKpp88Nze3oaEhfszRRx+dnJzcdNVtt90WQti4cWNzb4tvmALaroqKirFjx8YfnnPOOR07drznnnv2f+enoKAgLS1t6NCh8clzzz23cePGU045pekdpBEjRjS9d3/cccd16dKl6apjjz029t/Q3H9NoQfaotTU1BBCWlpa586d48PExMSMjIySkpLi4uJ9Ldy8eXNZWVnfvn2bDtu1a3fCCSfsdWT37t33ev2gR48ef/qKgtADHHzHH398YmLiH98t0759+xDCpk2b9rWwsrLyUDZa6AH+oZSUlNzc3NLS0sbGxqbzqqqqEELPnj33tXDAgAEdOnTYsGGD0AO0dBdeeGFVVdXatWvjk/r6+g0bNmRmZg4aNGif0UxIuOGGG0pKSr7++uum83Xr1s2bN0/oAVqQO+644+STT54/f3588sYbb9TU1Dz++OP7vzPz2GOPZWZm3nbbbbHL/xBCZWVlXl7epZdeGnsYe321tLQ0vqSmpmbnzp3btm1raGiID2MHND2smfiGKaDZtdgfarZu3brhw4ffeeedubm5X3zxxezZsx9++OExY8YccGFlZeWdd975/fffDx8+vLq6uqSkJD8//6STTgohjB49uqioqLy8/Mgjj8zJyXnqqafeeuut+fPnb9y4MRKJZGVljRs3Licn54Ybbvjmm29qa2u7du169tlnv/rqq0IPCH2zPFF1dfW77767adOmjIyMc889N/ZunL+osbGxqKioffv26enpLXr/hR5oy6FvC9yjBxB6AIQeAKEHQOgBEHoAhB4AoQcQegCEHgChB0DoARB6AIQeAKEHEHoAhB4AoQdA6AEQegCEHgChB0DoAYQeAKEHQOgBEHoAhB4AoQdA6AGEHgChB0DoARB6AIQeAKEHQOgBhB4AoQdA6AEQegCEHgChB0DoARB6AKEHQOgBEHoAhB4AoQdA6AEQegChB0DoARB6AIQeAKEHQOgBEHoAobcFAEIPwGEsyRb8uyKRiE0AXNEDIPQA7INbNy1FNBq1CYAregCEHgChBxB6AIQeAKEHQOgBEHoAhB4AoQcQegCEHgChB0DoARB6AIQeAKEHQOgBhB4AoQdA6AEQegCEHgChB0DoAYQeAKEHQOgBEHoAhB4AoQdA6AGEHgChB0DoARB6AIQeAKEHQOgBEHoAoQdA6AEQegCEHgChB0DoARB6AKEHQOgBEHoAhB4AoQdA6AEQegCEHkDoARB6AIQeAKEHQOgBEHoAhB5A6AEQegCEHgChB0DoARB6AIQeQOgBEHoAhB4AoQdA6AEQegCEHgChBxB6AIQeAKEHQOgBEHoAhB4AoQcQegCEHgChB0DoARB6AIQeAKEHEHoAhB4AoQdA6AEQegCEHgChB0DoAYQeAKEHQOgBEHoAhB4AoQdA6AGEHgChB0DoARB6AIQeAKEHQOgBhN4WAAg9AEIPgNADIPQACD0AQg+A0AMIPQBCD4DQAyD0AAg9AEIPgNADCD0AQg+A0AMg9AAIPQBCD4DQAyD0AEIPwGEuyRa0EJFIxCYArugBEHoA/lskGo3aBQBX9AAIPQBCD4DQAyD0AAg9AEIPIPQACD0cvsrLy20CQg+t1oIFC0aMGGEfEHponUpKSiZOnFhTU2MrEHponSZPnnzUUUfZB4QeWqd58+aNGjUqNTXVViD00Apt3rx5+fLlY8aM+WfLa2tr7SGHI79hijbknnvumT59+t9dtWXLlvvuu2/r1q3HHHPM7t27MzMzH3nkkQ4dOrz55pvPPvvsjh07jj/++KVLl86aNWvDhg07d+6sr6+fOnVqZmbmZ599tnTp0vr6+s2bN48aNermm292Cvh3RKFtmDt37uLFi2MfZ2ZmnnrqqX9l1aefftqpU6fZs2fHHu7Zsyc7O/vGG2+MRqN1dXWFhYW9evXKzs6eOHHiDz/8EDtm9OjRPXv2fO2112bOnBmbvPHGGyGEV155xVngX+HWDW1CSUnJZ5999ndv2pSXl19zzTVDhw6NX4xv3br1u+++27FjRwghKSlpwIABgwcPXr169bBhw7KysmLHDBs2rKysbOHChXl5efFJCOGdd95xInDrBprLvffe+w9u2rz88su//vprfn5+fJKRkVFcXNy9e/f4JBKJRKPRUaNGxSdpaWkhhKaTLl26JCcnV1RUOBEIPTSLuXPnXnTRRT179vy7C1esWBFC6NevX9Nh79699zosJSUlOTm5afpDCD169Gh6TGwIQg8HX1VV1YwZM26//fY5c+bEh7t27WrXrl1scu211x555JF/urayslKjEXpo6RISEmbOnLnXcNu2bRkZGRkZGSGExMTEfa0dMmTIK6+8sn79+nPOOcdOIvTQQiUnJ//xx9okJCSkpKQc8MfdXHXVVdOmTXvttdfGjRvXdD558uRHH300IcF7GThMLndsAW1NeXl5Q0NDaWnpAX/cTXp6+vTp0z/44IOlS5fGh0uWLDn66KPjla+oqKisrPz999/jB5SWlsb/jNm+fXtdXV3TCRxKkWg0ahdoI9asWXPHHXesWbMm1tyBAwf26dNnyZIlHTp02M+qDz/88O677+7fv392dvaqVasGDhyYn58fiURi3yS1bt26SCTSv3//sWPHXn311VdccUVhYeGePXtSUlJOP/30+fPnFxQULFy4sLi4OISQnZ2dn5/f9A05IPTQUuzevbukpKRPnz77/78CCD0Ah5p79ABCD4DQAyD0AAg9AEIPgNADIPQAQg+A0AMg9AAIPQBCD4DQAyD0AEIPgNADIPQACD0AQg+A0AMg9AAIPYDQAyD0AAg9AEIPgNADIPQA/MF/ANKrEI3zNWqwAAAAAElFTkSuQmCC" class="img-fluid" style="max-height:45mm;width:auto;max-width:100%;object-fit:contain" alt="Figure 5 — Schéma de principe : seules les cotes 5 cm, 4 cm et 6 cm sont utilisables ; ne rien mesurer sur le dessin."></a>
+</div>
+<p>Figure 5 — Schéma de principe : seules les cotes 5 cm, 4 cm et 6 cm sont utilisables ; ne rien mesurer sur le dessin.</p>
+</div>
+<p><strong>Défi B — Neuf billes.</strong> Parmi 9 billes d’apparence identique, 8 ont la même masse et 1 est un peu plus lourde. Avec une balance à deux plateaux (sans poids), comment trouver la bille lourde en <strong>deux pesées</strong> seulement ?</p>
+<p><strong>Défi C — Le cube de 1 m³.</strong> On découpe un cube de <span class="math inline">\(1\ \mathrm{m^{3}}\)</span> en cubes de <span class="math inline">\(1\ \mathrm{cm}\)</span> de côté, puis on les empile les uns sur les autres. Quelle est la hauteur de la pile ? La comparer à la hauteur du mont Blanc (<span class="math inline">\(4\,800\ \mathrm{m}\)</span>).</p>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript" src="../assets/3a9d3a075d73.js"></script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Code défilable","output":"Sortie défilable"};
+  </script>
+</div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+<details class="pp-history"><summary>Historique de cette ressource</summary><ul><li><div class="pp-history-version"><span><strong>Version 01.0</strong> · 4 décembre 2026</span></div><details class="pp-history-details"><summary>Détails</summary><ul class="pp-history-ai"><li><strong>Claude Sonnet 5.5</strong> · Conception de la séquence, rédaction, calcul et contrôle des valeurs (tools/unites_cprp.py), figures et fabrication des supports<ul><li>Choix du modèle : Modèle courant de la session ; contenus et valeurs à relire et valider par l&#x27;enseignant.</li></ul></li></ul></details></li></ul></details><div class="pp-pager"><a class="prev" rel="prev" href="../td-unites-03/cours.html" title="Précédent : TD 03 — Aires, volumes et masses de pièces"><small>&larr; Précédent</small><strong>TD 03 — Aires, volumes et masses de pièces</strong></a><a class="home" href="../index.html">&#8962; Retour à l'accueil du site</a></div></body></html>
