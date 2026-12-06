@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>TD 02 — Représenter en perspective</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+</style>
+
+
+<script src="../assets/e17a1d816e13.js"></script>
+<script src="../assets/3ba42a6c2a25.js" type="module"></script>
+<script src="../assets/749ce77dfc9b.js" type="module"></script>
+<script src="../assets/eb107f4ee765.js" type="module"></script>
+<script src="../assets/4d50586b1847.js"></script>
+<script src="../assets/41181eeec6d7.js"></script>
+<script src="../assets/69098e105d99.js"></script>
+<style type="text/css">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;white-space:normal;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style>
+<link rel="stylesheet" href="../assets/b67740617612.css">
+<script src="../assets/d2ea6c1e0cab.js"></script>
+<link rel="stylesheet" href="../assets/a4dcc0b722b5.css">
+<link rel="stylesheet" href="../assets/b882a3055f62.css">
+<script src="../assets/03dfe1fbce92.js"></script>
+<link rel="stylesheet" href="../assets/6d3f62d4d179.css">
+<style type="text/css">body:not(.glightbox-mobile) div.gslide div.gslide-description,
+body:not(.glightbox-mobile) div.gslide-description .gslide-title,
+body:not(.glightbox-mobile) div.gslide-description .gslide-desc {
+color: var(--quarto-body-color);
+background-color: var(--quarto-body-bg);
+}
+body:not(.glightbox-mobile) div.gslide-media {
+background-color: var(--quarto-body-bg);
+}
+.goverlay {
+background: rgba(0, 0, 0, 0.7);
+}
+div.gslide-description .gslide-title {
+margin-top: 0.25em;
+margin-bottom: 0.25em;
+font-weight: 500;
+font-family: inherit;
+}
+div.gslide-description .gslide-desc {
+padding-bottom: 0.5em;
+font-family: inherit;
+}
+</style>
+
+  <script src="../assets/599470321884.js"></script>
+  
+  <script>
+    (function () {
+      var script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src  = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js";
+      document.getElementsByTagName("head")[0].appendChild(script);
+    })();
+  </script>
+
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/477748c9cefe.css">
+</head>
+
+<body class="quarto-light"><link rel="stylesheet" href="../assets/eb8b1244028f.css"><nav class="pp-nav" aria-label="Navigation du site"><a href="../index.html">&#8962; Accueil</a><span class="seqname">Dessin technique normalisé : du réel à la représentation</span><span class="sp"></span><a class="prev" rel="prev" href="../td-dessin-01/cours.html" title="Précédent : TD 01 — Nommer les formes, lire traits, échelle et cartouche">&larr;<span class="lbl"> Précédent</span></a><a class="next" rel="next" href="../td-dessin-03/cours.html" title="Suivant : TD 03 — Projection orthogonale et disposition des vues"><span class="lbl">Suivant </span>&rarr;</a><a href="cours.pdf">PDF</a></nav><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="3">
+    <h2 id="toc-title">Dans cette ressource</h2>
+   
+  <ul>
+  <li><a href="#exercices" id="toc-exercices" class="nav-link active" data-scroll-target="#exercices">Exercices</a>
+  <ul class="collapse">
+  <li><a href="#activite-1" id="toc-activite-1" class="nav-link" data-scroll-target="#activite-1">Activité 1 — Isométrique sur papier</a></li>
+  <li><a href="#activite-2" id="toc-activite-2" class="nav-link" data-scroll-target="#activite-2">Activité 2 — La cavalière d&#39;une pièce plate</a></li>
+  <li><a href="#activite-3" id="toc-activite-3" class="nav-link" data-scroll-target="#activite-3">Activité 3 — Cavalière ou isométrique ?</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">TD 02 — Représenter en perspective</h1>
+<p class="subtitle lead">Conception préliminaire — BTS CPRP — première année</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Objectif.</strong> Esquisser une pièce simple en perspective isométrique et en perspective cavalière à partir de ses vues, et choisir la perspective adaptée à une pièce. <strong>Prérequis.</strong> Chapitre 2 du cours. <strong>Matériel.</strong> Crayon, gomme, règle ; pièces en cubes ou visualiseur 3D pour contrôler.</p>
+<p><strong>Parcours conseillé pour 1 h.</strong> Activité 1 : 25 min ; activité 2 : 20 min ; activité 3 : 15 min.</p>
+<section id="exercices" class="level2">
+<h2 class="anchored" data-anchor-id="exercices">Exercices</h2>
+<section id="activite-1" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-1">Activité 1 — Isométrique sur papier</h3>
+<p><span class="pp-niveau">Niveau 2/5</span></p>
+<p>Les trois vues de la figure 1 sont données ; <strong>un pas</strong> du quadrillage de la figure 1 vaut <strong>une unité</strong> de la pièce.</p>
+<div id="schema-td2-a1" class="pp-figure pp-compact">
+<div class="pp-diagram">
+<a href="figures/dessin-cours/td2-a1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure 1 — Trois vues d&#39;une pièce (à gauche) et papier isométrique (à droite)."><img role="img" aria-label="Figure 1 — Trois vues d&#39;une pièce (à gauche) et papier isométrique (à droite)." src="data:image/png;base64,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" class="img-fluid" style="max-height:52mm;width:auto;max-width:100%;object-fit:contain" alt="Figure 1 — Trois vues d&#39;une pièce (à gauche) et papier isométrique (à droite)."></a>
+</div>
+<p>Figure 1 — Trois vues d&#39;une pièce (à gauche) et papier isométrique (à droite).</p>
+</div>
+<ol type="1">
+<li>Relever sur les vues les trois dimensions de la <strong>boîte englobante</strong> (largeur, profondeur, hauteur), en unités : <span class="math inline">\(L = \dots\)</span> ; <span class="math inline">\(p = \dots\)</span> ; <span class="math inline">\(h = \dots\)</span></li>
+<li>Tracer cette boîte en trait fin sur le papier isométrique, puis <strong>retirer</strong> les volumes manquants.</li>
+<li>Repasser en trait fort les arêtes visibles.</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-2" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-2">Activité 2 — La cavalière d&#39;une pièce plate</h3>
+<p><span class="pp-niveau">Niveau 2/5</span></p>
+<p>La pièce de la figure 2 est un profil en U de <strong>2 unités</strong> de profondeur. On la dessine en <strong>cavalière</strong>, face avant dans le plan de la feuille. Un pas du quadrillage vaut une unité.</p>
+<div id="schema-td2-a2" class="pp-figure pp-compact">
+<div class="pp-diagram">
+<a href="figures/dessin-cours/td2-a2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure 2 — Trois vues d&#39;un profil en U (à gauche) et papier quadrillé (à droite)."><img role="img" aria-label="Figure 2 — Trois vues d&#39;un profil en U (à gauche) et papier quadrillé (à droite)." src="data:image/png;base64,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" class="img-fluid" style="max-height:52mm;width:auto;max-width:100%;object-fit:contain" alt="Figure 2 — Trois vues d&#39;un profil en U (à gauche) et papier quadrillé (à droite)."></a>
+</div>
+<p>Figure 2 — Trois vues d&#39;un profil en U (à gauche) et papier quadrillé (à droite).</p>
+</div>
+<ol type="1">
+<li>Tracer d’abord la <strong>face avant</strong> en vraie grandeur. Quelle forme a-t-elle ? Quelles sont ses dimensions ?</li>
+<li>Calculer la longueur dessinée d’une fuyante qui représente la profondeur de 2 unités avec un coefficient de réduction de 0,5 : <span class="math inline">\(\dots \times 0{,}5 = \dots\)</span> unité.</li>
+<li>Tracer les fuyantes à <strong>45°</strong> à partir de chaque sommet visible, puis fermer le contour de la face arrière et repasser en trait fort.</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-3" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-3">Activité 3 — Cavalière ou isométrique ?</h3>
+<p><span class="pp-niveau">Niveau 3/5</span></p>
+<p>Pour chaque situation, indiquer la perspective la plus adaptée et <strong>justifier en une phrase</strong>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Perspective</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a. Plaque mince percée de trois trous de diamètres différents, tous sur la face avant</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>b. Boîtier avec une rainure sur le dessus, un perçage sur la face avant et une nervure sur le côté</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>c. Croquis rapide au tableau d’un support en équerre</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>d. Présentation d’un produit à un client, trois faces en valeur</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Question complémentaire : une perspective suffit-elle pour fabriquer la pièce ? Pourquoi ?</p>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript" src="../assets/3a9d3a075d73.js"></script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Code défilable","output":"Sortie défilable"};
+  </script>
+</div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+<details class="pp-history"><summary>Historique de cette ressource</summary><ul><li><div class="pp-history-version"><span><strong>Version 01.0</strong> · 6 décembre 2026 — Première version : énoncés, corrigés et figures.</span></div><details class="pp-history-details"><summary>Détails</summary><ul class="pp-history-ai"><li><strong>Claude Sonnet 5.5</strong> · Rédaction des chapitres, TD, corrigés et fiche ; génération des figures par script (pièces en cubes, TikZ) ; contrôle du rendu des PDF<ul><li>Choix du modèle : Modèle courant de la session ; contenus, normes citées et choix pédagogiques à relire et valider par l&#x27;enseignant.</li></ul></li></ul></details></li></ul></details><div class="pp-pager"><a class="prev" rel="prev" href="../td-dessin-01/cours.html" title="Précédent : TD 01 — Nommer les formes, lire traits, échelle et cartouche"><small>&larr; Précédent</small><strong>TD 01 — Nommer les formes, lire traits, échelle et cartouche</strong></a><a class="next" rel="next" href="../td-dessin-03/cours.html" title="Suivant : TD 03 — Projection orthogonale et disposition des vues"><small>Suivant &rarr;</small><strong>TD 03 — Projection orthogonale et disposition des vues</strong></a><a class="home" href="../index.html">&#8962; Retour à l'accueil du site</a></div></body></html>

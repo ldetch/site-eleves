@@ -284,6 +284,54 @@
       "title": "Fiche synthèse — stocks et contrôle en production",
       "version": "01.0",
       "revision-date": "2026-12-05"
+    },
+    {
+      "id": "dessin-cprp",
+      "title": "Dessin technique normalisé : du réel à la représentation",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "td-dessin-01",
+      "title": "TD 01 — Nommer les formes, lire traits, échelle et cartouche",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "td-dessin-02",
+      "title": "TD 02 — Représenter en perspective",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "td-dessin-03",
+      "title": "TD 03 — Projection orthogonale et disposition des vues",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "td-dessin-04",
+      "title": "TD 04 — Arêtes cachées et vue manquante",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "td-dessin-05",
+      "title": "TD 05 — Coupes et sections",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "td-dessin-06",
+      "title": "TD 06 — Lire un dessin de définition",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
+    },
+    {
+      "id": "fiche-dessin",
+      "title": "Fiche synthèse — dessin technique normalisé",
+      "version": "01.0",
+      "revision-date": "2026-12-06"
     }
   ],
   "files_sha256": {
@@ -301,6 +349,7 @@
     "assets/3a9d3a075d73.js": "3a9d3a075d732cd19f26e197e63fad28ff7751b708fc29423ac9af3007d2b89b",
     "assets/3ba42a6c2a25.js": "3ba42a6c2a25993b79d214197b79fdd066cc005d58a4ce674faec563222a41a6",
     "assets/41181eeec6d7.js": "41181eeec6d7ba64cb9165f0e95563e34e026bde79e7c13aeec83270429b6fae",
+    "assets/477748c9cefe.css": "477748c9cefe6a4badbe6ff588e1ecaa0f96a94805ea6d809bccf5e986a6b5c4",
     "assets/4d50586b1847.js": "4d50586b184724d39ddfe0f6582861664eddd5e806e5a79e0dbaa832361414d0",
     "assets/599470321884.js": "599470321884ae3ad66174775a4e2b8e515ff007e6d25cf94f5547dc12f6aa03",
     "assets/69098e105d99.js": "69098e105d990f834cff1b7886d873444228ff63c590e5ff834d568f1115ed8b",
@@ -313,7 +362,12 @@
     "assets/e17a1d816e13.js": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9",
     "assets/eb107f4ee765.js": "eb107f4ee765de9fc32bf505604886fc9b50b4821e186db8e86f896873816b2c",
     "assets/eb8b1244028f.css": "eb8b1244028f7058cafe68dfc2d73ae881046e12c2b6d6a82ead16534e6a0c1c",
+    "dessin-cprp/cours.html": "2451be6e2fdb23bdce337f0fa33ecf82737a84a2d48401b788e56dba8d2ef0dd",
+    "dessin-cprp/cours.pdf": "c4bdfe3827b0b155d4c0b95809e5aec6f604ca3521d89acd980ffb97eaada5ef",
+    "dessin-cprp/diapo.pdf": "5ce9d65192ae65449a16f7bd2c1729973192e7d49809fbc673ebd856462e27a2",
     "favicon.svg": "0ade7373652b9c2fff98ab2beaeeb10ba3d112bf511d2d88f75f3dbbf1dacd6f",
+    "fiche-dessin/cours.html": "19afcc2df3ef1204373f8fc2de8e2cfb844839817c8c7b4701968fcba0bfa24a",
+    "fiche-dessin/cours.pdf": "287fb0f823ffade3412539c81096d22f95e90fffb9bc44c4c96bf47b621859c3",
     "fiche-liaisons-cinematiques/cours.html": "957b4a50da280129c45e361972bf3cefc986900ff62e7f91b7b87c68c8ebc241",
     "fiche-liaisons-cinematiques/cours.pdf": "c1234e05cc50b610c51640decee976d0eaf4c76a40b39b903098ed9e1175b9c3",
     "fiche-pivot-ajustements/cours.html": "ad2a79140a40f7a8c8cad7a9233b16092e7afdf78a17df36d43bdfb772ba8119",
@@ -330,7 +384,7 @@
     "fiche-trigo/cours.pdf": "abf0ccbda06fd42647fb438a7ef64c5c170892658114c5b5f6118412a0def3e9",
     "fiche-unites/cours.html": "d2fc5f7a240bed377baf910a9a235c3198d70f4bec62f1fdee9e1899163fbdce",
     "fiche-unites/cours.pdf": "2ed090f4904d40b2c07f1083c8a4c439ea076322bb74536eb0604efeb08770a8",
-    "index.html": "1e089519efcc514a37200dc586b9d8ebb8ca93aab867303f2ad56ef487060f0a",
+    "index.html": "4b27f49c79822f9352adb1e53a91b5c89cf5464d97139f64d00d7d62ebac71d0",
     "meca-gen-rdm/cours.html": "eaed95217f1b02dc9818799012902fd7b140c8af42b43e28046b9573e1f807f4",
     "meca-gen-rdm/cours.pdf": "e8dc4d326fb761938ebebb66de4eb9b07302e3e446669a9c8e2f554969f93116",
     "meca-gen-rdm/diapo.pdf": "eb81aff7b4dd5f25df2a723fde50cc8f44fcef6e803db414e5305fd7302dd0de",
@@ -341,6 +395,18 @@
     "stocks-cprp/cours.html": "a397a1bb49fd1763d93bb2192d6f777a1c19b49696362b562b38dc394e2dd45b",
     "stocks-cprp/cours.pdf": "e4ebf0522f4aea12eca1457504aa5bc90e945331bbcfa340f0024f7657ff0647",
     "stocks-cprp/diapo.pdf": "dd5c0b95cf0955c09c15a0fff7ab34005b68462a5a32775b67e72e7f0fb07dba",
+    "td-dessin-01/cours.html": "213714f22d969f6aca38be176e89d0a467ac66855051b9c5c63da65b5a0120a7",
+    "td-dessin-01/cours.pdf": "cadae2f3df149eeac755217be138ccf1a19de348ea946f180752aaa60e22421b",
+    "td-dessin-02/cours.html": "1c3502463162c4dbea337adaf63f3a12551d67e94d84eaec2d1141dbd3a5638e",
+    "td-dessin-02/cours.pdf": "3cecd8f6c9fe9bea607ffbf7e4a7d2b40020d95b9c515be79f9454c0510df36b",
+    "td-dessin-03/cours.html": "c8320d73c6be656e7db74b340c87ffb07f80fff9478615bce1393a7d599c22a5",
+    "td-dessin-03/cours.pdf": "399d9a55731c19888c82b12429e80004951598c6d955395d1f69fe10fc88d960",
+    "td-dessin-04/cours.html": "45f0b9ff747e6366fbf106434c8da4962d58ae4d5a15e13cbfa2d9b8cdbb827f",
+    "td-dessin-04/cours.pdf": "7652e53e7455521efc39f11d5aebb3330c4e59827adc234125a875a3e4138ae9",
+    "td-dessin-05/cours.html": "5a728478469d4947a5759e8f1627d2e5577d7dc25cd6b781a559e747975a2400",
+    "td-dessin-05/cours.pdf": "1b5828ae7b145f81c06eb0f8870964c1ed3400da06438d788e441eeff015a039",
+    "td-dessin-06/cours.html": "4f307425cbab152cf996443c57f3af8ae115fff4a02d73492e2f0c6dfef24b49",
+    "td-dessin-06/cours.pdf": "9000ba4a93fd7645bb49bf2ec35040e13a9965a988b70acc618394dd7fb0ff31",
     "td-liaisons-cinematiques/cours.html": "cf416601172976aa2471b2ef41115133e2f91aaa0cecc6c2dba63e61173ea933",
     "td-liaisons-cinematiques/cours.pdf": "2e9ef4591771b56013387378e620272e1109051a15e9260ddcef1992c034a9e5",
     "td-pivot-ajustements/cours.html": "628bf2897747850747be852dada26d29870883205dac3a6171f7ec8526230ebe",
