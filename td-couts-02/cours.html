@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>TD 02 — Taux horaire d’un centre d’usinage</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+</style>
+
+
+<script src="../assets/e17a1d816e13.js"></script>
+<script src="../assets/3ba42a6c2a25.js" type="module"></script>
+<script src="../assets/749ce77dfc9b.js" type="module"></script>
+<script src="../assets/eb107f4ee765.js" type="module"></script>
+<script src="../assets/4d50586b1847.js"></script>
+<script src="../assets/41181eeec6d7.js"></script>
+<script src="../assets/69098e105d99.js"></script>
+<style type="text/css">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;white-space:normal;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style>
+<link rel="stylesheet" href="../assets/b67740617612.css">
+<script src="../assets/d2ea6c1e0cab.js"></script>
+<link rel="stylesheet" href="../assets/a4dcc0b722b5.css">
+<link rel="stylesheet" href="../assets/b882a3055f62.css">
+
+  <script src="../assets/599470321884.js"></script>
+  
+  <script>
+    (function () {
+      var script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src  = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js";
+      document.getElementsByTagName("head")[0].appendChild(script);
+    })();
+  </script>
+
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/ee5da677292a.css">
+</head>
+
+<body class="quarto-light"><link rel="stylesheet" href="../assets/eb8b1244028f.css"><nav class="pp-nav" aria-label="Navigation du site"><a href="../index.html">&#8962; Accueil</a><span class="seqname">Chiffrage technico-économique</span><span class="sp"></span><a class="prev" rel="prev" href="../td-couts-01/cours.html" title="Précédent : TD 01 — Optimisation du débit de barres d&#x27;aluminium">&larr;<span class="lbl"> Précédent</span></a><a class="next" rel="next" href="../td-couts-03/cours.html" title="Suivant : TD 03 — Chiffrage complet d&#x27;une gamme"><span class="lbl">Suivant </span>&rarr;</a><a href="cours.pdf">PDF</a></nav><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="3">
+    <h2 id="toc-title">Dans cette ressource</h2>
+   
+  <ul>
+  <li><a href="#exercices" id="toc-exercices" class="nav-link active" data-scroll-target="#exercices">Exercices</a>
+  <ul class="collapse">
+  <li><a href="#activite-1" id="toc-activite-1" class="nav-link" data-scroll-target="#activite-1">Activité 1 — Taux horaire d&#39;un tour-fraiseur</a></li>
+  <li><a href="#activite-2" id="toc-activite-2" class="nav-link" data-scroll-target="#activite-2">Activité 2 — Effet du taux d&#39;utilisation</a></li>
+  </ul></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">TD 02 — Taux horaire d’un centre d’usinage</h1>
+<p class="subtitle lead">Procédés industriels — BTS CPRP — deuxième année</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Objectif.</strong> Construire le taux horaire machine, le taux opérateur et le taux global d’un tour-fraiseur, et mesurer l’effet du taux d’utilisation.</p>
+<div class="pp-definition">
+<p><strong>Repères et méthode.</strong> <span class="math inline">\(A=\dfrac{I-VR}{d}\)</span> ; <span class="math inline">\(H_p=u\times H_d\)</span> ; <span class="math inline">\(THM=\dfrac{A+M+Loc+Lic}{H_p}+P_{kW}\times p_{kWh}+Cons\)</span> ; <span class="math inline">\(THO=s\times\pi\)</span> ; <span class="math inline">\(TH=THM+THO\)</span>. Un coût n’est compté qu’<strong>une</strong> fois.</p>
+</div>
+<section id="exercices" class="level2">
+<h2 class="anchored" data-anchor-id="exercices">Exercices</h2>
+<section id="activite-1" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-1">Activité 1 — Taux horaire d&#39;un tour-fraiseur</h3>
+<p><span class="pp-niveau">Niveau 1/5</span></p>
+<p>Un atelier achète un tour-fraiseur de prix <span class="math inline">\(I=185\,000\)</span> € amorti linéairement sur <span class="math inline">\(d=7\)</span> ans, avec une valeur résiduelle de <span class="math inline">\(10\ \%\)</span> de <span class="math inline">\(I\)</span>. Données annuelles : maintenance <span class="math inline">\(4\ \%\)</span> de <span class="math inline">\(I\)</span> ; locaux 18 m² à 110 €/m² ; licences logicielles <span class="math inline">\(3\,000\)</span> €. La machine est disponible 215 jours de 7,50 h ; son taux d’utilisation est <span class="math inline">\(u=70\ \%\)</span>. Variables : puissance moyenne 7 kW, électricité <span class="math inline">\(0{,}16\)</span> €/kWh, consommables <span class="math inline">\(1{,}80\)</span> €/h. L’opérateur coûte <span class="math inline">\(34{,}00\)</span> €/h chargé et est présent <span class="math inline">\(60\ \%\)</span> du temps de marche.</p>
+<ol type="1">
+<li>Calculer l’amortissement annuel <span class="math inline">\(A\)</span>.</li>
+<li>Calculer les coûts fixes annuels (amortissement, maintenance, locaux, licences).</li>
+<li>Calculer les heures disponibles <span class="math inline">\(H_d\)</span> puis les heures productives <span class="math inline">\(H_p\)</span>.</li>
+<li>Calculer le taux machine <span class="math inline">\(THM\)</span> (part fixe, part variable, total).</li>
+<li>Calculer <span class="math inline">\(THO\)</span> puis <span class="math inline">\(TH\)</span>.</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+<section id="activite-2" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-2">Activité 2 — Effet du taux d&#39;utilisation</h3>
+<p><span class="pp-niveau">Niveau 2/5</span></p>
+<p>Un devis demande 6 min de cycle machine par pièce, sans préparation. On étudie trois taux d’utilisation de la machine de l’activité 1.</p>
+<ol type="1">
+<li>Compléter le tableau.</li>
+</ol>
+<div class="pp-tableau" rows="2.4">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Taux d’utilisation <span class="math inline">\(u\)</span></th>
+<th style="text-align: center;">50 %</th>
+<th style="text-align: center;">70 %</th>
+<th style="text-align: center;">85 %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Heures productives <span class="math inline">\(H_p\)</span> (h)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Taux machine <span class="math inline">\(THM\)</span> (€/h)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Taux global <span class="math inline">\(TH\)</span> (€/h)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coût de 6 min de cycle (€)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol start="2" type="1">
+<li>De combien le coût de la pièce varie-t-il entre <span class="math inline">\(u=50\ \%\)</span> et <span class="math inline">\(u=85\ \%\)</span> ?</li>
+<li>Pourquoi un client qui exige un délai court peut-il faire monter le coût de la pièce ?</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<p>Données fictives, créées pour cette séquence ; calculs vérifiés dans <code>tools/couts_td.py</code>.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript" src="../assets/3a9d3a075d73.js"></script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Code défilable","output":"Sortie défilable"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<details class="pp-history"><summary>Historique de cette ressource</summary><ul><li><div class="pp-history-version"><span><strong>Version 00.1</strong> · 9 décembre 2026 — Première rédaction (brouillon, énoncé et corrigé).</span></div><details class="pp-history-details"><summary>Détails</summary><ul class="pp-history-ai"><li><strong>Claude Sonnet 5.5</strong> · Rédaction, calculs et mise en forme · effort non précisé<ul><li>Choix du modèle : Modèle courant de Claude Code ; valeurs recalculées par des scripts et tests sans appel externe.</li></ul></li></ul></details></li></ul></details><div class="pp-pager"><a class="prev" rel="prev" href="../td-couts-01/cours.html" title="Précédent : TD 01 — Optimisation du débit de barres d&#x27;aluminium"><small>&larr; Précédent</small><strong>TD 01 — Optimisation du débit de barres d&#x27;aluminium</strong></a><a class="next" rel="next" href="../td-couts-03/cours.html" title="Suivant : TD 03 — Chiffrage complet d&#x27;une gamme"><small>Suivant &rarr;</small><strong>TD 03 — Chiffrage complet d&#x27;une gamme</strong></a><a class="home" href="../index.html">&#8962; Retour à l'accueil du site</a></div></body></html>

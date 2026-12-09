@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>TP 01 — MicroFactory : usinage ou impression 3D, mesurer et chiffrer</title>
+<style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+</style>
+
+
+<script src="../assets/e17a1d816e13.js"></script>
+<script src="../assets/3ba42a6c2a25.js" type="module"></script>
+<script src="../assets/749ce77dfc9b.js" type="module"></script>
+<script src="../assets/eb107f4ee765.js" type="module"></script>
+<script src="../assets/4d50586b1847.js"></script>
+<script src="../assets/41181eeec6d7.js"></script>
+<script src="../assets/69098e105d99.js"></script>
+<style type="text/css">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;white-space:normal;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style>
+<link rel="stylesheet" href="../assets/b67740617612.css">
+<script src="../assets/d2ea6c1e0cab.js"></script>
+<link rel="stylesheet" href="../assets/a4dcc0b722b5.css">
+<link rel="stylesheet" href="../assets/b882a3055f62.css">
+
+  <script src="../assets/599470321884.js"></script>
+  
+  <script>
+    (function () {
+      var script = document.createElement("script");
+      script.type = "text/javascript";
+      script.src  = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js";
+      document.getElementsByTagName("head")[0].appendChild(script);
+    })();
+  </script>
+
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/ee5da677292a.css">
+</head>
+
+<body class="quarto-light"><link rel="stylesheet" href="../assets/eb8b1244028f.css"><nav class="pp-nav" aria-label="Navigation du site"><a href="../index.html">&#8962; Accueil</a><span class="seqname">TP 01 — MicroFactory : usinage ou impression 3D, mesurer et chiffrer</span><span class="sp"></span><a href="cours.pdf">PDF</a></nav><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="3">
+    <h2 id="toc-title">Dans cette ressource</h2>
+   
+  <ul>
+  <li><a href="#exercices" id="toc-exercices" class="nav-link active" data-scroll-target="#exercices">Exercices</a>
+  <ul class="collapse">
+  <li><a href="#activite-1" id="toc-activite-1" class="nav-link" data-scroll-target="#activite-1">Activité 1 — Préparer et relever les données</a></li>
+  <li><a href="#activite-2" id="toc-activite-2" class="nav-link" data-scroll-target="#activite-2">Activité 2 — Calculer les coûts et comparer</a></li>
+  </ul></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">TP 01 — MicroFactory : usinage ou impression 3D, mesurer et chiffrer</h1>
+<p class="subtitle lead">Procédés industriels — BTS CPRP — deuxième année</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Objectif.</strong> Fabriquer une même pièce par deux procédés de la MicroFactory (usinage sur la Makera Z1, impression 3D FDM sur l’Elegoo Centauri Carbon 2), relever les données réelles de production et comparer les coûts.</p>
+<div class="pp-definition">
+<p><strong>Repères et méthode.</strong> <span class="math inline">\(CR=F+N\times v\)</span> ; <span class="math inline">\(v=\text{matière}+\text{temps machine}\times THM+\text{temps opérateur}\times THO+\text{outil}\)</span> ; <span class="math inline">\(F=T_{prep}\times TH\)</span> (<span class="math inline">\(T_{prep}\)</span> en h si <span class="math inline">\(TH\)</span> est en €/h ; convertir les minutes relevées) ; <span class="math inline">\(N^*=\dfrac{F_2-F_1}{v_1-v_2}\)</span>. <strong>Toutes les valeurs de ce TP sont à mesurer ou à relever</strong> : aucune donnée n’est fournie.</p>
+</div>
+<section id="exercices" class="level2">
+<h2 class="anchored" data-anchor-id="exercices">Exercices</h2>
+<div class="pp-encadre pp-vigilance">
+<p><strong>Sécurité et organisation</strong></p>
+<ul>
+<li>Porter les protections prévues (lunettes ; protections auditives pour l’usinage) et respecter les consignes de la MicroFactory.</li>
+<li>Faire valider le fichier de fabrication et les réglages par l’enseignant <strong>avant</strong> de lancer la machine.</li>
+<li>Ne jamais ouvrir la machine ni intervenir dans la zone de travail pendant un cycle.</li>
+<li>Noter chaque valeur avec son unité et la source de la mesure (chronomètre, balance, étiquette, notice).</li>
+</ul>
+</div>
+<section id="activite-1" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-1">Activité 1 — Préparer et relever les données</h3>
+<p><span class="pp-niveau">Niveau 2/5</span></p>
+<p>La pièce à fabriquer est donnée par l’enseignant (support de capteur ou pièce équivalente ; le dessin coté, le modèle et les fichiers de fabrication déjà validés pour les deux postes, ainsi que la grille de contrôle de conformité, sont remis en séance). Deux postes sont utilisés : l’usinage (Makera Z1) et l’impression 3D FDM (Elegoo Centauri Carbon 2). Pour chacun, relever les données ci-dessous. <strong>Laisser vide ce qui n’a pas pu être mesuré</strong> et l’indiquer. Préciser l’unité d’achat de la matière (€/kg, €/plaque, €/bobine) et si la puissance est celle de l’étiquette ou une moyenne mesurée ; le prix du kWh et le salaire chargé sont donnés par l’enseignant. Noter la source de chaque valeur (chronomètre, balance, notice, enseignant) dans la marge.</p>
+<ol type="1">
+<li>Compléter le tableau des données relevées.</li>
+</ol>
+<div class="pp-tableau" rows="1.0">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Donnée à relever</th>
+<th style="text-align: center;">Unité</th>
+<th style="text-align: center;">Usinage</th>
+<th style="text-align: center;">FDM</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Matière : référence, prix d’achat</td>
+<td style="text-align: center;">€ (unité d’achat ?)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Masse de matière consommée par pièce</td>
+<td style="text-align: center;">g</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Masse des supports ou des copeaux</td>
+<td style="text-align: center;">g</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Temps de préparation</td>
+<td style="text-align: center;">min</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Temps de cycle d’une pièce</td>
+<td style="text-align: center;">min</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Intervention de l’opérateur pendant le cycle</td>
+<td style="text-align: center;">min</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pièces conformes / produites</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Prix d’achat de la machine</td>
+<td style="text-align: center;">€</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Puissance électrique</td>
+<td style="text-align: center;">W (nominale ou mesurée ?)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Présence opérateur en préparation</td>
+<td style="text-align: center;">min</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Prix du kWh ; salaire chargé</td>
+<td style="text-align: center;">€/kWh ; €/h</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Outil : prix et durée de vie</td>
+<td style="text-align: center;">€ ; min</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="activite-2" class="level3 pp-activite">
+<h3 class="anchored" data-anchor-id="activite-2">Activité 2 — Calculer les coûts et comparer</h3>
+<p><span class="pp-niveau">Niveau 3/5</span></p>
+<p>À partir de <strong>vos</strong> relevés et des hypothèses d’amortissement données par l’enseignant (durée et heures d’utilisation par an), calculer les coûts.</p>
+<ol type="1">
+<li>Calculer le taux horaire machine de chaque poste (amortissement + énergie). Préciser les hypothèses choisies.</li>
+<li>Calculer le coût variable <span class="math inline">\(v\)</span> de chaque procédé (matière, machine, opérateur, outil).</li>
+<li>Calculer le coût fixe <span class="math inline">\(F\)</span> de chaque procédé (préparation).</li>
+<li>Compléter le tableau de coût par série.</li>
+</ol>
+<div class="pp-tableau" rows="2.4">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Procédé</th>
+<th style="text-align: center;"><span class="math inline">\(F\)</span> (€)</th>
+<th style="text-align: center;"><span class="math inline">\(v\)</span> (€/pièce)</th>
+<th style="text-align: center;"><span class="math inline">\(CR\)</span> pour <span class="math inline">\(N=10\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(CR\)</span> pour <span class="math inline">\(N=200\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Usinage</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Impression FDM</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ol start="5" type="1">
+<li>Calculer le seuil d’équivalence <span class="math inline">\(N^*\)</span> s’il est positif ; sinon dire quel procédé est le moins cher quel que soit le volume, et pourquoi (droites parallèles, ou un procédé a à la fois le plus petit <span class="math inline">\(F\)</span> et le plus petit <span class="math inline">\(v\)</span>).</li>
+<li>Comparer aussi la qualité obtenue (état de surface, tolérances relevées, aspect) et la disponibilité de la machine.</li>
+<li>Conclure : quel procédé choisir pour 10 pièces ? Pour 200 pièces ? Justifier avec vos mesures et préciser les limites de votre étude (nombre d’essais, incertitudes).</li>
+</ol>
+</section>
+<div class="pp-workspace">
+<p>À rédiger : schéma, démarche, calculs et conclusion.</p>
+</div>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<p>Données fictives, créées pour cette séquence ; calculs vérifiés dans <code>tools/couts_td.py</code>.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript" src="../assets/3a9d3a075d73.js"></script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Code défilable","output":"Sortie défilable"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<details class="pp-history"><summary>Historique de cette ressource</summary><ul><li><div class="pp-history-version"><span><strong>Version 00.1</strong> · 9 décembre 2026 — Première rédaction (brouillon, énoncé et corrigé).</span></div><details class="pp-history-details"><summary>Détails</summary><ul class="pp-history-ai"><li><strong>Claude Sonnet 5.5</strong> · Rédaction, calculs et mise en forme · effort non précisé<ul><li>Choix du modèle : Modèle courant de Claude Code ; valeurs recalculées par des scripts et tests sans appel externe.</li></ul></li></ul></details></li></ul></details><div class="pp-pager"><a class="home" href="../index.html">&#8962; Retour à l'accueil du site</a></div></body></html>

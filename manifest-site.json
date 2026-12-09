@@ -208,6 +208,72 @@
       "revision-date": "2026-12-05"
     },
     {
+      "id": "chiffrage-cprp",
+      "title": "Chiffrage technico-économique",
+      "version": "00.3",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "formulaire-chiffrage",
+      "title": "Formulaire de chiffrage technico-économique",
+      "version": "00.1",
+      "revision-date": "2026-12-08"
+    },
+    {
+      "id": "fiche-chiffrage",
+      "title": "Fiche synthèse — chiffrage technico-économique",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-01",
+      "title": "TD 01 — Optimisation du débit de barres d'aluminium",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-02",
+      "title": "TD 02 — Taux horaire d'un centre d'usinage",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-03",
+      "title": "TD 03 — Chiffrage complet d'une gamme",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-04",
+      "title": "TD 04 — Support de capteur : internalisation, sous-traitance et investissement",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-05",
+      "title": "TD 05 — Alpine A110 : production pluriannuelle, lots et stocks",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-06",
+      "title": "TD 06 — Optimisation d'une cellule : TRS et non-qualité",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "td-couts-07",
+      "title": "TD 07 — Choix d'un processus : sensibilité et décision multicritère",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
+      "id": "tp-couts-01",
+      "title": "TP 01 — MicroFactory : usinage ou impression 3D, mesurer et chiffrer",
+      "version": "00.1",
+      "revision-date": "2026-12-09"
+    },
+    {
       "id": "stocks-cprp",
       "title": "Stocks et contrôle en production",
       "version": "01.2",
@@ -362,10 +428,16 @@
     "assets/e17a1d816e13.js": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9",
     "assets/eb107f4ee765.js": "eb107f4ee765de9fc32bf505604886fc9b50b4821e186db8e86f896873816b2c",
     "assets/eb8b1244028f.css": "eb8b1244028f7058cafe68dfc2d73ae881046e12c2b6d6a82ead16534e6a0c1c",
+    "assets/ee5da677292a.css": "ee5da677292a38146f8846a800b1d39d86620be2e7e885390f97c30f49a2d450",
+    "chiffrage-cprp/cours.html": "b1e386c4136355bb53bbf7acba7fc43988f5c0cff18a54eaeea9a4609f883364",
+    "chiffrage-cprp/cours.pdf": "7a3bb7730e31c46d794b7f4e007caf89279d3b4f7a77268c3cdf0b46d3908756",
+    "chiffrage-cprp/diapo.pdf": "32598cf1c24e649904f92cc88f1d5e8bd6bd9aa8649529d40ac830d99aaabdec",
     "dessin-cprp/cours.html": "2451be6e2fdb23bdce337f0fa33ecf82737a84a2d48401b788e56dba8d2ef0dd",
     "dessin-cprp/cours.pdf": "c4bdfe3827b0b155d4c0b95809e5aec6f604ca3521d89acd980ffb97eaada5ef",
     "dessin-cprp/diapo.pdf": "5ce9d65192ae65449a16f7bd2c1729973192e7d49809fbc673ebd856462e27a2",
     "favicon.svg": "0ade7373652b9c2fff98ab2beaeeb10ba3d112bf511d2d88f75f3dbbf1dacd6f",
+    "fiche-chiffrage/cours.html": "bb75680b69cbc81d16ad278122daf91cff2e9d2675c7756d3ebf3a433370b97e",
+    "fiche-chiffrage/cours.pdf": "1ecec253def5a46dea50128acb1621b448add00a045992a0abe182d66bc1e516",
     "fiche-dessin/cours.html": "19afcc2df3ef1204373f8fc2de8e2cfb844839817c8c7b4701968fcba0bfa24a",
     "fiche-dessin/cours.pdf": "287fb0f823ffade3412539c81096d22f95e90fffb9bc44c4c96bf47b621859c3",
     "fiche-liaisons-cinematiques/cours.html": "957b4a50da280129c45e361972bf3cefc986900ff62e7f91b7b87c68c8ebc241",
@@ -384,7 +456,9 @@
     "fiche-trigo/cours.pdf": "abf0ccbda06fd42647fb438a7ef64c5c170892658114c5b5f6118412a0def3e9",
     "fiche-unites/cours.html": "d2fc5f7a240bed377baf910a9a235c3198d70f4bec62f1fdee9e1899163fbdce",
     "fiche-unites/cours.pdf": "2ed090f4904d40b2c07f1083c8a4c439ea076322bb74536eb0604efeb08770a8",
-    "index.html": "4b27f49c79822f9352adb1e53a91b5c89cf5464d97139f64d00d7d62ebac71d0",
+    "formulaire-chiffrage/cours.html": "d55d5e57d6f0245546a5c40cb500dc51836508de1754bf36493ad54e58a24e97",
+    "formulaire-chiffrage/cours.pdf": "5c40e5ad195930a3fba29df88644f15d8dae751d5db33c22ee1248724133284d",
+    "index.html": "b40ef1523a3da40cbf47bdc80ee9b80b8945992e5163579c2329468ce0b9a4fa",
     "meca-gen-rdm/cours.html": "eaed95217f1b02dc9818799012902fd7b140c8af42b43e28046b9573e1f807f4",
     "meca-gen-rdm/cours.pdf": "e8dc4d326fb761938ebebb66de4eb9b07302e3e446669a9c8e2f554969f93116",
     "meca-gen-rdm/diapo.pdf": "eb81aff7b4dd5f25df2a723fde50cc8f44fcef6e803db414e5305fd7302dd0de",
@@ -395,6 +469,20 @@
     "stocks-cprp/cours.html": "a397a1bb49fd1763d93bb2192d6f777a1c19b49696362b562b38dc394e2dd45b",
     "stocks-cprp/cours.pdf": "e4ebf0522f4aea12eca1457504aa5bc90e945331bbcfa340f0024f7657ff0647",
     "stocks-cprp/diapo.pdf": "dd5c0b95cf0955c09c15a0fff7ab34005b68462a5a32775b67e72e7f0fb07dba",
+    "td-couts-01/cours.html": "ec88b44f4aa43b420a8e7b2b59a9b78058234791397e5b5b93ec9f70405a4f7c",
+    "td-couts-01/cours.pdf": "973ee10a09045dd3c2bf270e5c20daf203022d83a75ae3a225415d71ad9c7e44",
+    "td-couts-02/cours.html": "22613f318ad36e9cfcae4de4c5fc60ba1805b696675c931806107afc2aa6415a",
+    "td-couts-02/cours.pdf": "a3e142145c7df8fbc48b8c415546316beb96d343f024e3c680116ff35e441f79",
+    "td-couts-03/cours.html": "ca6319a6609a2cf4537fd59b60acfaaaaa7718ce2e0e6fbbd62de28baf908fa6",
+    "td-couts-03/cours.pdf": "7a577d5143d0677e9c56558657fbc7107b686d79a77dde764dea435825daa73b",
+    "td-couts-04/cours.html": "d4a3e5b52d6dbea63180782aad3afd227886b3bd9bd3450cfd0bbdce461df70c",
+    "td-couts-04/cours.pdf": "a2f2e0861dbe1ed70e4dd4b1ce9bd9c70e956ac135beb6dcc8b7782390e7a03f",
+    "td-couts-05/cours.html": "6a109917dc80177460f8de3ea62b56636acfdfc7aed177a048eba6119a814527",
+    "td-couts-05/cours.pdf": "5d1c1d07b09a82d04f6ac78bed809659e389fbca76781f5728b421d27fb214e1",
+    "td-couts-06/cours.html": "c4bbd5cc247fd3470e5cd861ecf477a861c5b061d42ffaf52535eda63e36a0ff",
+    "td-couts-06/cours.pdf": "e36844265226ff40c0f56dfdcbc4c55e5fa98b43ee6b802f2e3bba27dd70a849",
+    "td-couts-07/cours.html": "e415bf51c7011a82d904beeef145f1f4c9be3a2053ac90651c6f43042e48b6bd",
+    "td-couts-07/cours.pdf": "2f1715d8a1d64a88bb89d11f0dcda0ed524752a30b1a3e5185ae47d3d07fe741",
     "td-dessin-01/cours.html": "213714f22d969f6aca38be176e89d0a467ac66855051b9c5c63da65b5a0120a7",
     "td-dessin-01/cours.pdf": "cadae2f3df149eeac755217be138ccf1a19de348ea946f180752aaa60e22421b",
     "td-dessin-02/cours.html": "1c3502463162c4dbea337adaf63f3a12551d67e94d84eaec2d1141dbd3a5638e",
@@ -469,6 +557,8 @@
     "td-unites-03/cours.pdf": "0fb43ab98029af453b5264c1c9c9ea2cac1a7781d3fb0895d69d6d20d5b487b8",
     "td-unites-04/cours.html": "b2c847b94898f97f624c3f44c47f95fe2c5bda1ab1803781b6c24ada2bf27e15",
     "td-unites-04/cours.pdf": "a13680fb5e76cfb0142b0bbcaa8f2ba6b3e40f0e627f074993bb3c9a6f9f575e",
+    "tp-couts-01/cours.html": "84f18d68a4b119b98f6b0b9cbc9643e30bc7ebe8a21fdb2ed68a014632416703",
+    "tp-couts-01/cours.pdf": "68f3f3e5d2184eb2d693e1cf10983259c7afb44448b39cd99b68c18465ed481f",
     "trigo-cprp/cours.html": "956e5c5c42089100664e7f8b0c51a08c17d7bd8217b8726f378038549d6dbf3b",
     "trigo-cprp/cours.pdf": "c263f92c716798174a861fb7a4ec93d837af306098866cc890b9b4dbb5224ad9",
     "trigo-cprp/diapo.pdf": "5bab9f6b722405ba169ef20ce7af070d843a43edb1c7184c665aeb2d252da638",
