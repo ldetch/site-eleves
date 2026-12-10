@@ -410,6 +410,78 @@
       "title": "TP — Inserts filetés thermosertis : influence de l'épaisseur de paroi",
       "version": "00.1",
       "revision-date": "2026-12-09"
+    },
+    {
+      "id": "ee-continuite",
+      "title": "Continuité de fabrication de l'atelier : cours flash",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s1-ilot1",
+      "title": "TP S1A — Recharge d'une batterie de téléphone",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s1-ilot2",
+      "title": "TP S1B — Capteurs embarqués et consommation au repos",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s1-ilot3",
+      "title": "TP S1C — Profil de consommation d'une machine",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s1-application",
+      "title": "S1 application — Continuité de service (armoire et Téléo)",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s2-modeles",
+      "title": "S2 — Modéliser une machine dans Scilab",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s3-ilot1",
+      "title": "TP S3A — Gisement solaire : PVGIS et inclinaison",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s3-ilot2",
+      "title": "TP S3B — Mini-éolienne et chaîne de conversion",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s3-ilot3",
+      "title": "TP S3C — Bilan production − consommation et SOC",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s3-synthese",
+      "title": "S3 synthèse — Panneaux, batterie ou les deux ?",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "ee-s4-etude-cas",
+      "title": "S4 — Étude de cas : onduleur pour une impression de 6 h",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
+    },
+    {
+      "id": "fiche-ee-continuite",
+      "title": "Fiche synthèse — Continuité de fabrication de l'atelier",
+      "version": "00.1",
+      "revision-date": "2026-12-10"
     }
   ],
   "files_sha256": {
@@ -445,11 +517,36 @@
     "dessin-cprp/cours.html": "62bf99044e9c7b53e47f25d35dd0d107deb4863c7e3787c15e66509a654326c2",
     "dessin-cprp/cours.pdf": "bbf66c1eaf4c59741c98c0694e45a1b25cee94d4e4e79d382d5b784176dc4a55",
     "dessin-cprp/diapo.pdf": "5ce9d65192ae65449a16f7bd2c1729973192e7d49809fbc673ebd856462e27a2",
+    "ee-continuite/cours.html": "a10ce4f42b08566d97c8dfb8d9f6a2c5e872809b512e517e14553d21e7dabe1e",
+    "ee-continuite/cours.pdf": "1bc3803406b2e6648f7e920e07acb1de1fb2d5f28b079c030e2c9536f1456b3a",
+    "ee-continuite/diapo.pdf": "6765f1f7f901695c41a5d4fbed348226bbe55eff8b5b401c7d80dcd5c8fab509",
+    "ee-s1-application/cours.html": "a6b09970f45aeb1510371c5f4fa260e173d3bc4d33035b796aca9fd54eda5971",
+    "ee-s1-application/cours.pdf": "ea40539f97295722b4ce372cfc000fd3bb1da5992774d6a24d1ff4d04d1c7ff0",
+    "ee-s1-ilot1/cours.html": "f98dde983114c4566f811844b84e8169b1fedaabca09978aafe0d1fc34f598ab",
+    "ee-s1-ilot1/cours.pdf": "36a4542ec19eadf12a1b7375475e2e57297c379af67ca8c33c414ceb76d6d43f",
+    "ee-s1-ilot2/cours.html": "c2d19685c293829f41a1db2541305c35cc680fd32482aefdda829f57f47c5fbc",
+    "ee-s1-ilot2/cours.pdf": "3f5e8a6227bcbf4eb645adc8899398fe50ae1e5b7910280015944b145afd6877",
+    "ee-s1-ilot3/cours.html": "240d5601df8e4c8b1b509acf85cd29c7b9d32dc8ef292239e1665403286b64e4",
+    "ee-s1-ilot3/cours.pdf": "f022b57bb62447f7113591a42636537ab361aa8224e021be5a603980c574d876",
+    "ee-s2-modeles/cours.html": "e38cf14189f2192c55e84b2a67efb11016b3659d0316d620832f4dd5760de38a",
+    "ee-s2-modeles/cours.pdf": "026ee209c6a5c7fad46aa7f2ef8f56dd4ba614cb6980d930e6d1f91ec6c81466",
+    "ee-s3-ilot1/cours.html": "a80fff0173d45f0e0c4d06ca7b52b81f079ef667a759752fa18d82f4a01dbf59",
+    "ee-s3-ilot1/cours.pdf": "bc10d754bbde0e53b903308fb451d80b9f22a2f26adae51868609e1ef37e1561",
+    "ee-s3-ilot2/cours.html": "495ea338b27b342b9ba07e476309723d604ed3083733ddea90c3932afd53f3eb",
+    "ee-s3-ilot2/cours.pdf": "9293b0773ab641940a9b466ccd016486033a4a1e4cefa2c521d1c36d064d120b",
+    "ee-s3-ilot3/cours.html": "3c9e5d95f3e854d8f1defe9f339a395a3b6f7d84516de9cead54c768317f2c57",
+    "ee-s3-ilot3/cours.pdf": "5c71132de25b8d63548106e9e1bfe273e30cfd0bc567c56924d7621389a9642e",
+    "ee-s3-synthese/cours.html": "643aa10675ffe6429a59006e06c839baa465307e849401b9ddb15f3d88b2a3c6",
+    "ee-s3-synthese/cours.pdf": "0aa03f8cb6e6411b3f7707b95e3625c06ff7a3f738618c1793f0bf0d753051e4",
+    "ee-s4-etude-cas/cours.html": "b8754c28e89b8e59641e56d4c9c854f272efb09b7afb68b3bdebf13299987378",
+    "ee-s4-etude-cas/cours.pdf": "6246877b70ddc2adcb29fffc3d35572dc905090287759da2f1fc65f73812cc2e",
     "favicon.svg": "0ade7373652b9c2fff98ab2beaeeb10ba3d112bf511d2d88f75f3dbbf1dacd6f",
     "fiche-chiffrage/cours.html": "bb75680b69cbc81d16ad278122daf91cff2e9d2675c7756d3ebf3a433370b97e",
     "fiche-chiffrage/cours.pdf": "9c23ecfae53b21b18b447cf943c319ee748c719017fe06bd6395c8908e2c3597",
     "fiche-dessin/cours.html": "f2920acc4949564f3257c3615d286520611933b4cefeebc20116ec4ebcaf802f",
     "fiche-dessin/cours.pdf": "5532296abc16726d445721aa98e8499a18431f9cd73941f1e9dd6fd200e99339",
+    "fiche-ee-continuite/cours.html": "8356acf5ec422cf0eef0fab7eb36d3564692c4569b64264e68a7a8f5e511aee5",
+    "fiche-ee-continuite/cours.pdf": "bf5f5ced8bf771b45288c55aab2d8c46c77e652e61b781a8a3b764e02ea8ba5a",
     "fiche-liaisons-cinematiques/cours.html": "35083c8ca076afefc2db035daa0a86f467fd1996f8c4b6cacfbbc1ec10716590",
     "fiche-liaisons-cinematiques/cours.pdf": "daff17135d2fc326f7446ced0ae3b6bb8c84cf02a79c2a61ecefea91cb86f051",
     "fiche-pivot-ajustements/cours.html": "5f1bc5034d1e0f02c07207fccdff7c886c34d4cb6aa21803810db5bf0fc66b1b",
@@ -468,7 +565,7 @@
     "fiche-unites/cours.pdf": "8086a18c994ffa6856a2b519d6ec74dfbfcdb5c7070eb764b9b5ba065c610ce5",
     "formulaire-chiffrage/cours.html": "d55d5e57d6f0245546a5c40cb500dc51836508de1754bf36493ad54e58a24e97",
     "formulaire-chiffrage/cours.pdf": "393f45361d82a53fcde25bebe3b9f4faafa45155fd8611bb3aae5e9d933c59f2",
-    "index.html": "4c9ae2963bc053b4fdc380edf08dbfea7062a0e09e6669220cd73b48bca0d1bf",
+    "index.html": "f0708afda39963339a4b63132cf507836431b1e3eaf69d99a7e552e52803b0a8",
     "meca-gen-rdm/cours.html": "1e5cc4bd41060aa482a808f7eda88a32ac250949a8494760c740bd499dbb9981",
     "meca-gen-rdm/cours.pdf": "6fe52aaca38901551ddfd6c424b1173bf2bdefdad3af41e937505275ac5c8c06",
     "meca-gen-rdm/diapo.pdf": "eb81aff7b4dd5f25df2a723fde50cc8f44fcef6e803db414e5305fd7302dd0de",
