@@ -53,7 +53,7 @@ main table:not(.sourceCode) thead th { background: #d8ebec; border-bottom: 2px s
 main table:not(.sourceCode) tbody tr:nth-child(even) td { background: #f3f5f6; }
 .pp-etapes ol { list-style: none; counter-reset: etape; padding-left: 0; }
 .pp-etapes li { counter-increment: etape; background: #e8f3f2; border: 1px solid #8cc3be; border-radius: 6px; padding: .5rem .8rem .5rem 3rem; margin: 0 0 .9rem; position: relative; }
-.pp-etapes li::before { content: counter(etape); position: absolute; left: .7rem; top: .45rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #1f6f6b; color: #fff; font-weight: bold; text-align: center; line-height: 1.7rem; }
+.pp-etapes li::before { content: counter(etape); position: absolute; left: .7rem; top: .45rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #bfe3df; border: 1px solid #1f6f6b; color: #000; font-weight: bold; text-align: center; line-height: 1.7rem; }
 .pp-encadre { border: 2px solid #a33; background: #fdf0f0; border-radius: 6px; padding: .6rem 1rem; margin: 1rem 0; }
 .pp-encadre.pp-verif { border-color: #3a7d3a; background: #eef8ee; }
 .pp-encadre.pp-reussite { border-color: #1f6f6b; background: #e8f3f2; }
@@ -67,3 +67,12 @@ main table:not(.sourceCode) tbody tr:nth-child(even) td { background: #f3f5f6; }
 .pp-rappel { --pp-c: #6b4aa0; --pp-bg: #f5f1fa; --pp-titre: "Rappel"; }
 .pp-remarque { --pp-c: #5d6b73; --pp-bg: #f4f6f7; --pp-titre: "Remarque"; }
 .pp-application { --pp-c: #3a7d3a; --pp-bg: #eff8ef; --pp-titre: "Application"; }
+.pp-exemple { border-radius: 6px; border-left-color: #2a8a9a; background: #eef8fa; }
+.pp-exemple::before { content: "Exemple"; display: block; font-weight: 700; color: #2a8a9a; margin-bottom: .3rem; }
+.pp-encadre { border-radius: 10px; }
+
+.pp-definition, .pp-exemple { border-radius: 6px; border-left-width: 4px; }
+.pp-definition { border-color: #2a7f7a; background: #f1f8f7; }
+.pp-definition::before { content: "Définition"; display: block; font-weight: 700; color: #2a7f7a; margin-bottom: .3rem; }
+.pp-exemple { border-color: #2a8a9a; background: #eaf7fa; }
+.pp-solution { border-radius: 6px; }
