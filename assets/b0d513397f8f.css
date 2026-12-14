@@ -76,3 +76,10 @@ main table:not(.sourceCode) tbody tr:nth-child(even) td { background: #f3f5f6; }
 .pp-definition::before { content: "Définition"; display: block; font-weight: 700; color: #2a7f7a; margin-bottom: .3rem; }
 .pp-exemple { border-color: #2a8a9a; background: #eaf7fa; }
 .pp-solution { border-radius: 6px; }
+
+.correction-visuelle.pp-solution { color: #193549 !important; background: #fff; border: 1px solid #aacdc8; border-radius: 12px; padding: clamp(10px, 2vw, 25px); scroll-margin-top: 70px; }
+.correction-visuelle.pp-solution::before { display: none; }
+.correction-visuelle nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.correction-visuelle nav a { padding: 7px 12px; color: #fff; background: #075e61; border-radius: 6px; text-decoration: none; }
+.correction-visuelle nav a:hover, .correction-visuelle nav a[aria-current] { background: #923d15; }
+.correction-visuelle img { max-width: 100%; height: auto; }
